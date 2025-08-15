@@ -1,0 +1,2760 @@
+23:00:12''257 <Saga_Noren> 0,1 --- Equipos participantes ---
+23:00:17''303 <Saga_Noren> 4,1 KAMIKAZES
+23:00:18''814 <Saga_Noren> 4,1 >>>1,0 ALE BERKOWITZ BOBONITA CALIFA DANI_1026 FRAGILE GLEVION JERONIMO KURAGE SEO_D|^_^|B
+23:00:58''185 <Saga_Noren> 0,6 LIDERES
+23:00:59''700 <Saga_Noren> 0,6 >>>1,0 ALASKAYOUNG ALETHEIA CHINORRIN CLYDE82 COSIQUINA FRANCINCO LABLANCO PADEL_LOBB PADOVANO VORNOFF
+23:01:44''810 <Saga_Noren> 0,1 --- DATOS RESETEADOS ---
+23:01:44''812 <seo_d|^_^|b> em
+23:01:45''960 <Kurage> ah
+23:01:46''316 <Saga_Noren> 0,2 GleviBot 0,5 ©Glevion v 1.4.7
+23:01:48''665 <Glevion> desesperados
+23:01:48''821 <Saga_Noren> 0,1 Pregunta: 0,4 1 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:01:48''960 <Glevion> xD
+23:01:50''631 <Jeronimo> xd
+23:01:50''638 <Saga_Noren> 6,15 CIENCIA0,1 (MATEMÁTICAS) ¿CÓMO SE LE LLAMA AL VALOR QUE MÁS SE REPITE O VALOR MÁS COMÚN EN UNA SERIE ESTADÍSTICA?4,0 ( 1 palabra )
+23:01:52''567 <AlaskaYoung> moda
+23:01:52''752 <lablanco> moda
+23:01:52''938 <Jeronimo> moda
+23:01:53''022 <Glevion> moda
+23:01:53''235 <padel_lobb> moda
+23:01:53''312 <Kurage> moda
+23:01:53''528 <Califa> moda
+23:01:53''676 <bobonita> moda
+23:01:53''759 <Clyde82> moda
+23:01:53''760 <francinco> moda
+23:01:53''841 <PadovanO> moda
+23:01:53''843 <Dani_1026> moda
+23:01:53''925 <vornoff> moda
+23:01:54''016 <Aletheia> moda
+23:01:54''095 <seo_d|^_^|b> moda
+23:01:54''285 <Ale> maoda
+23:01:54''387 <Berkowitz> moda
+23:01:54''466 <cosiquina> moda
+23:01:54''583 <Ale> moda
+23:01:54''716 <Fragile> moda
+23:01:55''474 <cosiquina> moda
+23:01:55''584 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:01:56''750 <cosiquina> moda
+23:01:57''086 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''17
+23:01:58''587 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 00''36
+23:02:00''088 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''44
+23:02:01''604 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 00''66
+23:02:02''300 <seo_d|^_^|b> jerooooooooo glevvvvvv 
+23:02:03''109 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''73
+23:02:04''628 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 00''95
+23:02:06''132 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''10
+23:02:06''457 <Jeronimo> olessss Glevion, Kurage, Califa!!!
+23:02:07''143 <Dani_1026> Glevion, tú vas a la moda?
+23:02:07''636 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''18
+23:02:09''140 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''18
+23:02:09''626 <Jeronimo> bien bien boboooo!!!
+23:02:09''869 <seo_d|^_^|b> kurage califa bobooooooo 
+23:02:10''645 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''26
+23:02:12''160 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''26
+23:02:12''981 <Glevion> para nada
+23:02:13''664 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''35
+23:02:14''178 <Jeronimo> Dani_1026 oeoeoe
+23:02:14''793 <seo_d|^_^|b> daniiiiiiiii 
+23:02:15''164 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''44
+23:02:16''669 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''52
+23:02:17''241 <Glevion> me ves acaso diciendo "bro"?
+23:02:18''189 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''81
+23:02:19''709 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''89
+23:02:20''380 <Jeronimo> oles seo_d|^_^|b, Berkowitz!!!
+23:02:20''694 <seo_d|^_^|b> berkoooooo 
+23:02:21''212 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>ALE por 0,1 00''01
+23:02:23''980 <Dani_1026> vamos, Ale
+23:02:24''230 <Saga_Noren> 2,0 La buena: 0,4 MODA2,0 Mandada por: SICA
+23:02:24''635 <seo_d|^_^|b> ouch Ale daleeeee
+23:02:26''211 <padel_lobb> la hora!
+23:02:26''479 <Ale> xDDDDDDD
+23:02:26''553 <lablanco> plenooooo
+23:02:28''156 <Jeronimo> Ale aaaaaaaay que pena, joe!
+23:02:28''571 <Califa> ánimo Ale!
+23:02:29''115 <Jeronimo> vamos
+23:02:30''313 <Kurage> ale, asi nooooo
+23:02:31''350 <Kurage> ains
+23:02:39''256 <Saga_Noren> 0,1 Pregunta: 0,4 2 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:02:41''078 <Saga_Noren> 3,15 BIOLOGÍA0,1 ¿CÓMO SE CONOCE VULGARMENTE A LOS NEMÁTODOS?4,0 ( 2 palabras )
+23:02:45''088 <Saga_Noren> 0,14 xxxxxxx xxxxxxxx
+23:02:47''971 <AlaskaYoung> gusanos redondos
+23:02:49''182 <Dani_1026> gusanos redondos
+23:02:49''427 <vornoff> gusanos redondos
+23:02:49''503 <PadovanO> gusanos redondos
+23:02:49''505 <Glevion> gusanos redondos
+23:02:49''584 <lablanco> gusanos redondos
+23:02:49''586 <Clyde82> gusanos redondos
+23:02:49''671 <Jeronimo> gusanos redondos
+23:02:49''814 <padel_lobb> gusanos redondos
+23:02:50''394 <cosiquina> gusanos redondos
+23:02:50''481 <francinco> gusanos rdedondos
+23:02:50''837 <Aletheia> gusanos redondos
+23:02:50''973 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:02:52''477 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''21
+23:02:52''537 <francinco> buena
+23:02:53''979 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''45
+23:02:54''368 <lablanco> buenisima
+23:02:54''885 <seo_d|^_^|b> daniiiiiiiii 
+23:02:55''498 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''53
+23:02:56''457 <Jeronimo> oles dani!
+23:02:56''593 <Kurage> no digo lo que estaba inventando xD
+23:02:57''013 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''53
+23:02:58''176 <Kurage> jesús
+23:02:58''517 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''61
+23:02:59''372 <seo_d|^_^|b> glevvvvv 
+23:02:59''687 <Jeronimo> bien ahi glevvvvvv
+23:03:00''038 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''61
+23:03:00''363 <padel_lobb> ouch
+23:03:01''538 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''70
+23:03:03''049 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''84
+23:03:03''620 <seo_d|^_^|b> jeroooooooo 
+23:03:04''558 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>COSIQUINA por 0,1 00''43
+23:03:04''790 <padel_lobb> uf
+23:03:07''591 <Saga_Noren> 2,0 La buena: 0,4 GUSANOS REDONDOS2,0 Mandada por: DESCONOCIDO
+23:03:08''564 <Aletheia> aupa cosiquina casi
+23:03:10''702 <Jeronimo> enga kamissssssshhhhhhh
+23:03:15''519 <Kurage> menos mal que no le he dado al enter, que si no salgo en todos los telediarios
+23:03:17''988 <seo_d|^_^|b> gogogo Kamis
+23:03:22''623 <Saga_Noren> 0,1 Pregunta: 0,4 3 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:03:23''305 <Jeronimo> jajaja, Kurage, no hgas eso!
+23:03:24''438 <Saga_Noren> 12,8 MÚSICA0,1 COMPLETA: LA QUINTA ESTACIÓN (DARÍA) "Y DARÍA, TANTAS COSAS DARÍA. SOLO PORQUE ESTE MUNDO..."4,0 ( 4 palabras )
+23:03:28''452 <Saga_Noren> 0,14 xx xxxxxx xxx xxxxxxx
+23:03:31''468 <Saga_Noren> 0,14 xx xxxxxx xxx xExxxxx
+23:03:35''483 <Saga_Noren> 0,14 xx xIxxxx xxx xExxIxx
+23:03:38''313 <Jeronimo> no tan deprisa girara
+23:03:40''280 <Dani_1026> no tan deprisa girar
+23:03:41''177 <Kurage> tan no deprisa girara
+23:03:41''314 <Saga_Noren> 4,1>>>JERONIMO4,0 acea
+23:03:41''317 <PadovanO> no girara tan deprisa
+23:03:41''627 <francinco> no tan deprisa girara
+23:03:41''886 <Ale> no tan deprisa girar
+23:03:42''400 <Glevion> what
+23:03:42''631 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>KURAGE por 0,1 00''87
+23:03:42''778 <francinco> buena
+23:03:42''865 <Dani_1026> oh
+23:03:44''126 <Califa> Jeronimo ole!
+23:03:44''490 <Jeronimo> ufff
+23:03:44''632 <bobonita> oleeee
+23:03:44''851 <seo_d|^_^|b> Jerooo y olé
+23:03:44''933 <Glevion> no me cabía eso ahí
+23:03:45''455 <Kurage> dios Jeronimo, te odio
+23:03:45''532 <Glevion> bien
+23:03:45''646 <Saga_Noren> 2,0 La buena: 0,4 NO GIRARA TAN DEPRISA2,0 Mandada por: YAZMINE
+23:03:47''093 <Clyde82> buena 
+23:03:47''530 <Jeronimo> que comeduras con el girar
+23:03:50''165 <Dani_1026> buena, Jeronimo
+23:03:50''247 <lablanco> ole jero, yo pensaba que las de karaoke se iban a quitar
+23:03:52''262 <Jeronimo> ace, ojo!
+23:03:52''899 <Dani_1026> lástima, Kurage
+23:03:53''514 <Kurage> estaba en tensión total porque sabía que la sabías
+23:03:57''661 <Saga_Noren> 2,14 Puntuación de equipos
+23:03:58''676 <Saga_Noren> 2,14 1º 0,1 15 0,6LIDERES
+23:03:58''920 <Jeronimo> pos que sigan xD
+23:03:59''892 <Saga_Noren> 2,14 2º 0,1 12 4,1KAMIKAZES
+23:04:00''206 <Dani_1026> entraba
+23:04:00''792 <Kurage> y no llegaba...
+23:04:00''922 <Clyde82> girara o girase
+23:04:04''143 <Saga_Noren> 0,1 Pregunta: 0,4 4 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:04:05''369 <Jeronimo> jaja
+23:04:05''698 <Kurage> y a mí no me salía
+23:04:05''958 <Saga_Noren> 3,8 GASTRONOMÍA0,1 ¿EN QUE COMUNIDAD AUTÓNOMA COMEN "VIEJAS"?4,0 ( 1 palabra )
+23:04:07''933 <Dani_1026> andalucia
+23:04:08''010 <Glevion> canarias
+23:04:08''224 <PadovanO> andalucia
+23:04:08''309 <AlaskaYoung> cantabria
+23:04:08''388 <Jeronimo> andalucia
+23:04:08''475 <Kurage> canarias
+23:04:08''558 <Califa> andalucia
+23:04:08''822 <Clyde82> andalucia
+23:04:08''909 <Fragile> murcia
+23:04:08''910 <lablanco> andalucia
+23:04:08''911 <vornoff> asturias
+23:04:08''991 <cosiquina> andalucia
+23:04:09''098 <Dani_1026> canarias
+23:04:09''175 <seo_d|^_^|b> andaalucia
+23:04:09''457 <Berkowitz> andalucia
+23:04:09''541 <bobonita> muric
+23:04:09''543 <PadovanO> canarias
+23:04:09''543 <francinco> canarias
+23:04:09''544 <Aletheia> canariaa
+23:04:09''625 <padel_lobb> andalucia
+23:04:09''627 <Clyde82> canarias
+23:04:09''756 <Fragile> andalucia
+23:04:09''840 <lablanco> canarias
+23:04:09''842 <AlaskaYoung> extremadura
+23:04:09''843 <vornoff> qndaluciaq
+23:04:09''931 <cosiquina> murcia
+23:04:10''008 <Jeronimo> canarias
+23:04:10''009 <Glevion> andalucia
+23:04:10''248 <Berkowitz> canarias
+23:04:10''388 <francinco> andalucia
+23:04:10''474 <Dani_1026> extremadura
+23:04:10''475 <PadovanO> cantabria
+23:04:10''558 <AlaskaYoung> andalucioa
+23:04:10''641 <Califa> extremadura
+23:04:10''755 <Aletheia> canarias
+23:04:10''841 <Kurage> anadalucia
+23:04:10''941 <Ale> andalucia
+23:04:11''021 <Saga_Noren> 4,1>>>GLEVION2,0 scratchea
+23:04:11''067 <padel_lobb> canarias
+23:04:11''265 <Jeronimo> extremadura
+23:04:11''343 <cosiquina> canarias
+23:04:11''495 <vornoff> murcia
+23:04:11''654 <AlaskaYoung> andalucia
+23:04:11''909 <Dani_1026> baleares
+23:04:11''991 <Califa> canaraias
+23:04:12''073 <Ale> canarias
+23:04:12''522 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''46
+23:04:12''942 <padel_lobb> galicia
+23:04:13''181 <AlaskaYoung> andalucai
+23:04:14''021 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''08
+23:04:15''350 <AlaskaYoung> canarias
+23:04:15''537 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''53
+23:04:15''601 <Jeronimo> oles glev, Kurage, Dani_1026!
+23:04:16''181 <seo_d|^_^|b> glevv kurageeeee daniiiiiiiii 
+23:04:17''053 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''53
+23:04:18''570 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''61
+23:04:20''070 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''83
+23:04:20''237 <Kurage> Glevion, tú comes viejas? XDDD
+23:04:21''585 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''99
+23:04:21''642 <Dani_1026> buena, Glevion; qué son
+23:04:23''102 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>BERKOWITZ por 0,1 00''24
+23:04:23''442 <seo_d|^_^|b> jeroooooooo
+23:04:25''110 <Glevion> me relaciono con viejas
+23:04:26''044 <Glevion> más bien
+23:04:26''134 <Saga_Noren> 2,0 La buena: 0,4 CANARIAS2,0 Mandada por: KRAMEL
+23:04:27''588 <Jeronimo> que no diga cómo
+23:04:28''150 <Dani_1026> maduritas
+23:04:28''263 <Kurage> jajajaja
+23:04:28''812 <Glevion> xD
+23:04:30''599 <Dani_1026> vamos, Berkowitz
+23:04:30''855 <Jeronimo> va berko, vamos!
+23:04:34''698 <Dani_1026> qué son las viejas, Glevion
+23:04:36''919 <Glevion> peces
+23:04:37''064 <Jeronimo> ay estos yogurines...
+23:04:39''797 <seo_d|^_^|b> personas mayores
+23:04:41''169 <Saga_Noren> 0,1 Pregunta: 0,4 5 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:04:41''331 <Jeronimo> una +30
+23:04:42''980 <Saga_Noren> 5,11 CINE0,1 ¿QUÉ ACTRIZ INTERPRETA A RITA, LA PRODUCTORA, EN "ATRAPADO EN EL TIEMPO" (1992)?4,0 ( 2 palabras )
+23:04:46''999 <Saga_Noren> 0,14 xxxxx xxxxxxxxx
+23:04:47''463 <lablanco> andie macdowell
+23:04:48''535 <cosiquina> andie macdowell
+23:04:48''712 <Clyde82> andie macdowell
+23:04:48''800 <vornoff> mcdowell andie
+23:04:48''905 <Fragile> andie macdowell
+23:04:49''045 <Dani_1026> andie macdowell
+23:04:49''218 <Glevion> andie macdowel
+23:04:49''301 <padel_lobb> macdowwel andie
+23:04:49''891 <PadovanO> macdowell andie
+23:04:49''987 <Califa> andie macdowell
+23:04:50''074 <Glevion> andie macdowell
+23:04:50''076 <Jeronimo> andie macdowell
+23:04:50''076 <Kurage> andie macdowel
+23:04:50''161 <AlaskaYoung> andie macdowell
+23:04:50''475 <Saga_Noren> 0,6>>>LABLANCO2,0 scratchea
+23:04:50''845 <AlaskaYoung> mierda
+23:04:50''940 <francinco> buena
+23:04:51''017 <padel_lobb> asjfkasjdfs
+23:04:51''768 <Ale> andie macdowell
+23:04:51''976 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''07
+23:04:53''491 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''24
+23:04:54''061 <Aletheia> olee
+23:04:54''572 <Jeronimo> complicadisimo de poner eso xD
+23:04:55''008 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''44
+23:04:56''524 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''58
+23:04:57''570 <Kurage> ya te digo
+23:04:58''024 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>PADOVANO por 0,1 00''43
+23:04:58''659 <seo_d|^_^|b> fragile daniiiiiii 
+23:04:59''654 <padel_lobb> dos uves dobles puse
+23:05:00''374 <Jeronimo> Fragile bien, en las dificiles apareces, eh!
+23:05:01''056 <Saga_Noren> 2,0 La buena: 0,4 ANDIE MACDOWELL2,0 Mandada por: HOWLITA
+23:05:02''177 <Jeronimo> Dani_1026 ole ole
+23:05:04''675 <seo_d|^_^|b> una menos de cine
+23:05:06''095 <Kurage> tampoco la hubiese pensado rápido
+23:05:12''405 <Kurage> oles, Fragile, te la confiaba
+23:05:13''067 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:05:14''073 <Saga_Noren> 0,1 4 1,0·1,0CLYDE821,0–DANI_10261,0–JERONIMO1,0–LABLANCO1,0–
+23:05:15''584 <Saga_Noren> 0,1 3 1,0·1,0GLEVION1,0–PADOVANO1,0–
+23:05:17''086 <Saga_Noren> 0,1 2 1,0·1,0ALASKAYOUNG1,0–COSIQUINA1,0–FRANCINCO1,0–KURAGE1,0–PADEL_LOBB1,0–VORNOFF1,0–
+23:05:17''726 <Jeronimo> calidá
+23:05:18''600 <Saga_Noren> 0,1 1 1,0·1,0ALETHEIA1,0–BERKOWITZ1,0–BOBONITA1,0–CALIFA1,0–FRAGILE1,0–SEO_D|^_^|B1,0–
+23:05:20''958 <Fragile> era facilita, no?
+23:05:23''136 <Saga_Noren> 0,1 Pregunta: 0,4 6 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:05:23''898 <seo_d|^_^|b> vamos alee
+23:05:24''948 <Saga_Noren> 4,11 GEOGRAFÍA0,1 ¿DE QUE PROVINCIA CANADIENSE ES EDMONTON SU CAPITAL?4,0 ( 1 palabra )
+23:05:25''512 <Jeronimo> jaja
+23:05:27''025 <AlaskaYoung> alberta
+23:05:27''302 <Dani_1026> alberta
+23:05:27''601 <Califa> toronto
+23:05:27''684 <lablanco> ontrio
+23:05:27''869 <Dani_1026> ontario
+23:05:28''069 <Clyde82> ontar
+23:05:28''149 <vornoff> alberta
+23:05:28''150 <padel_lobb> alberta
+23:05:28''231 <Aletheia> alberta
+23:05:28''233 <Glevion> alberta
+23:05:28''315 <Jeronimo> alberta
+23:05:28''403 <Califa> albertaq
+23:05:28''404 <seo_d|^_^|b> alberta
+23:05:28''405 <Kurage> alberta
+23:05:28''532 <Berkowitz> alberta
+23:05:28''615 <PadovanO> alberta
+23:05:28''616 <francinco> alberta
+23:05:28''696 <lablanco> alberta
+23:05:28''697 <bobonita> alberta
+23:05:28''821 <cosiquina> alberta
+23:05:28''899 <Clyde82> alberta
+23:05:29''002 <Glevion> toronto
+23:05:29''117 <Fragile> quebec
+23:05:29''247 <Aletheia> ñontrio
+23:05:29''407 <Berkowitz> ontario
+23:05:29''484 <Glevion> ontario
+23:05:29''564 <Jeronimo> ontario
+23:05:29''668 <francinco> ontario
+23:05:29''896 <padel_lobb> ontario
+23:05:30''029 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:05:30''386 <Glevion> quebec
+23:05:30''496 <Jeronimo> quebec
+23:05:30''921 <Aletheia> b
+23:05:30''998 <bobonita> ontari0
+23:05:31''214 <cosiquina> ontario
+23:05:31''545 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 00''27
+23:05:32''963 <Ale> ontrio
+23:05:33''058 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''12
+23:05:33''362 <Ale> alberta
+23:05:33''779 <seo_d|^_^|b> daniiiiiiiii 
+23:05:34''580 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''12
+23:05:36''094 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''20
+23:05:36''834 <Jeronimo> bien dani!
+23:05:37''595 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''20
+23:05:39''096 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''29
+23:05:40''106 <Jeronimo> oles gleeeeeeeev
+23:05:40''611 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''37
+23:05:42''111 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''37
+23:05:43''578 <seo_d|^_^|b> glevvvv jerooooooo califaaa
+23:05:43''626 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''38
+23:05:45''143 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''50
+23:05:46''659 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''59
+23:05:47''521 <padel_lobb> uf
+23:05:47''943 <seo_d|^_^|b> kurageeeeee berkooooooo
+23:05:48''176 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''59
+23:05:48''299 <Jeronimo> amos califaa, seoooo, kuuuuuuuuuuuur, berko! esos kamis ahi!
+23:05:49''690 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''67
+23:05:51''198 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''67
+23:05:52''706 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''79
+23:05:52''885 <Jeronimo> enga ale, te veo
+23:05:53''410 <seo_d|^_^|b> bobooooooo 
+23:05:54''224 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''87
+23:05:54''503 <Jeronimo> bobonita ole ole
+23:05:57''240 <Saga_Noren> 2,0 La buena: 0,4 ALBERTA2,0 Mandada por: MERCATOR
+23:06:01''027 <Dani_1026> a cuánto se paga la apuesta de que lablanco HA estado
+23:06:03''237 <lablanco> bien 5 de los 6 ultimos morados
+23:06:05''160 <lablanco> pues no
+23:06:05''481 <Jeronimo> todos te animamos aleee
+23:06:07''600 <Dani_1026> vaya
+23:06:07''687 <Kurage> xD
+23:06:08''930 <Jeronimo> jajajaja
+23:06:09''253 <Saga_Noren> 2,14 Puntuación de equipos
+23:06:10''265 <Saga_Noren> 2,14 1º 0,1 31 0,6LIDERES
+23:06:11''483 <Saga_Noren> 2,14 2º 0,1 26 4,1KAMIKAZES
+23:06:13''444 <seo_d|^_^|b> vamos kamis
+23:06:15''723 <Saga_Noren> 0,1 Pregunta: 0,4 7 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:06:16''005 <Jeronimo> y mira que es toda una provincia
+23:06:16''165 <Glevion> xD
+23:06:17''534 <Saga_Noren> 3,11 IDIOMAS0,1 SINÓNIMO DE "CONNUBIO"4,0 ( 1 palabra )
+23:06:19''295 <Clyde82> boda
+23:06:20''181 <Jeronimo> boda
+23:06:20''266 <Glevion> boda
+23:06:20''267 <Aletheia> boda
+23:06:20''349 <vornoff> boda
+23:06:20''350 <Dani_1026> boda
+23:06:20''351 <AlaskaYoung> boda
+23:06:20''434 <Califa> boda
+23:06:20''517 <lablanco> boda
+23:06:20''518 <francinco> boda
+23:06:20''600 <PadovanO> matrimonio
+23:06:20''601 <seo_d|^_^|b> boda
+23:06:20''602 <cosiquina> boda
+23:06:20''602 <Berkowitz> boda
+23:06:20''603 <bobonita> boda
+23:06:20''726 <padel_lobb> boda
+23:06:20''814 <Kurage> matrimonio
+23:06:20''815 <Fragile> boda
+23:06:21''228 <Kurage> boda
+23:06:21''372 <PadovanO> boda
+23:06:21''790 <Glevion> matrimonio
+23:06:21''868 <Dani_1026> matrimonio
+23:06:22''059 <AlaskaYoung> matrimonio
+23:06:22''166 <bobonita> matrimonio
+23:06:22''250 <seo_d|^_^|b> matrimonio
+23:06:22''331 <Jeronimo> matrimonio
+23:06:22''414 <Aletheia> matrimonio
+23:06:22''501 <lablanco> matrimonio
+23:06:22''586 <Berkowitz> matrimoni
+23:06:22''664 <Califa> matrimonio`
+23:06:23''177 <Ale> boda
+23:06:23''611 <Saga_Noren> 0,6>>>PADOVANO2,0 scratchea
+23:06:24''072 <cosiquina> matromonio
+23:06:24''429 <Ale> matriomonio
+23:06:25''129 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''21
+23:06:25''155 <Aletheia> olee
+23:06:25''796 <Jeronimo> bb
+23:06:26''645 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''19
+23:06:27''904 <Jeronimo> oles kur, plases ahi
+23:06:28''162 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''26
+23:06:28''355 <lablanco> no es lo mismo?
+23:06:28''695 <padel_lobb> bah
+23:06:29''679 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 01''45
+23:06:30''245 <seo_d|^_^|b> kurageeee glevvv daniiiiiiiiii 
+23:06:30''632 <Jeronimo> bien glev, dani!
+23:06:31''197 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''56
+23:06:32''710 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''64
+23:06:33''010 <seo_d|^_^|b> bobooooo
+23:06:34''226 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''73
+23:06:35''726 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''81
+23:06:36''325 <seo_d|^_^|b> jerooooooooo 
+23:06:37''099 <Jeronimo> bobooo y seooo! oles ahi
+23:06:37''227 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''90
+23:06:38''741 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>CALIFA por 0,1 00''07
+23:06:41''178 <seo_d|^_^|b> ouch califa
+23:06:41''759 <Saga_Noren> 2,0 Las buenas: 0,4 MATRIMONIO, CASAMIENTO, ENLACE, NUPCIAS, CASORIO, HIMENEO, ESPONSALES, DESPOSORIO, DESPOSORIOS2,0 Mandada por: SAINT-
+23:06:43''406 <Kurage> auch, Califa!
+23:06:44''052 <Jeronimo> venga venga, califa, arriba!
+23:06:47''231 <PadovanO> flipa
+23:06:48''727 <Jeronimo> enga Ale, no desesperes!
+23:06:49''444 <seo_d|^_^|b> gogogo  Kamis
+23:06:50''845 <Dani_1026> #revisar 7 Añade multis, inútil
+23:06:53''862 <Glevion> XD
+23:06:54''354 <seo_d|^_^|b> vamos ale tú puedes
+23:06:56''805 <Saga_Noren> 0,1 Pregunta: 0,4 8 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:06:58''173 <Jeronimo> cuantas confianzas!
+23:06:58''622 <Saga_Noren> 1,11 DEPORTE0,1 NATACIÓN - SUECA CUÁDRUPLE CAMPEONA DEL MUNDO EN 100 METROS MARIPOSA (2009, 2013, 2015 Y 2017)4,0 ( 2 palabras )
+23:07:01''258 <Kurage> vamos
+23:07:02''411 <Jeronimo> sarah sjostrom
+23:07:02''657 <lablanco> sarah sjostrom
+23:07:04''047 <Glevion> sarah sjostrom
+23:07:04''139 <Dani_1026> sarah sjostrom
+23:07:04''293 <AlaskaYoung> srah sjostrom
+23:07:04''507 <Clyde82> sarah sjostrom
+23:07:04''586 <Jeronimo> sarah sjostroem
+23:07:04''662 <PadovanO> sarah sjostrom
+23:07:04''750 <Aletheia> sararh sjotrom
+23:07:04''919 <Berkowitz> sarah sjostrom
+23:07:05''092 <Califa> sarah sjostrom
+23:07:05''204 <padel_lobb> therese alssamanr
+23:07:05''362 <Kurage> sarah sjostrom
+23:07:05''418 <Saga_Noren> 4,1>>>JERONIMO2,0 scratchea
+23:07:05''439 <bobonita> sarah sjostron
+23:07:05''710 <cosiquina> sarah sjostrom
+23:07:05''787 <seo_d|^_^|b> sarah sjostrom
+23:07:06''933 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''24
+23:07:07''696 <Fragile> victor sjostrom
+23:07:08''305 <AlaskaYoung> joer
+23:07:08''451 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''63
+23:07:09''965 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''72
+23:07:11''482 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>CLYDE82 por 0,1 00''10
+23:07:12''043 <seo_d|^_^|b> Jeroooooooooooo glevvvvvv daniiiiiiiiii
+23:07:12''957 <Jeronimo> oles glev, dani
+23:07:14''137 <lablanco> y alguno mas lleva desde que se envio la pregunta
+23:07:14''234 <seo_d|^_^|b> gogogo Kamis
+23:07:14''499 <Saga_Noren> 2,0 Las buenas: 0,4 SARAH SJOSTROM, SARAH SJÖSTRÖM, SARAH SJOESTROEM2,0 Mandada por: SEO
+23:07:15''378 <Aletheia> aupa Clyde82 vamos
+23:07:15''608 <Califa> bien kamis !
+23:07:16''154 <Kurage> me ha faltado un nadado
+23:07:19''020 <seo_d|^_^|b> me comí la hache 
+23:07:19''118 <Kurage> nadador
+23:07:19''316 <Califa> bien capi !
+23:07:21''488 <seo_d|^_^|b> meirda
+23:07:22''173 <Dani_1026> #revisar 8 Actualiza
+23:07:23''072 <Kurage> cachis
+23:07:23''150 <Jeronimo> se puede revisar
+23:07:24''733 <Jeronimo> gracias
+23:07:25''017 <Jeronimo> xd
+23:07:26''508 <Saga_Noren> 2,14 Puntuación de equipos
+23:07:27''508 <Saga_Noren> 2,14 1º 0,1 36 0,6LIDERES
+23:07:28''727 <Saga_Noren> 2,14 2º 0,1 35 4,1KAMIKAZES
+23:07:30''143 <Glevion> tendrías que haber dicho "Actualiza, puto"
+23:07:31''138 <seo_d|^_^|b> gogogo
+23:07:32''961 <Saga_Noren> 0,1 Pregunta: 0,4 9 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:07:34''777 <Saga_Noren> 5,11 CINE0,1 ¿ACTOR QUE EN LA FICCIÓN, PARA MATAR EL TIEMPO, JUGABA AL TIRO AL BLANCO CON LOS JUDÍOS DEL CAMPO DE CONCENTRACIÓN A SU CARGO? (1993)4,0 ( 2 palabras )
+23:07:35''811 <Jeronimo> a mi mas respeto, por favor
+23:07:38''791 <Saga_Noren> 0,14 xxxxx xxxxxxx
+23:07:39''318 <Jeronimo> joder
+23:07:39''810 <lablanco> ralph fiennes
+23:07:40''825 <padel_lobb> liam neeeson
+23:07:41''310 <AlaskaYoung> ralph fiennes
+23:07:41''393 <Glevion> ralph fiennes
+23:07:41''571 <Dani_1026> ralph fiennes
+23:07:41''661 <PadovanO> ralph fiennes
+23:07:41''662 <Jeronimo> ralph fiennes
+23:07:41''750 <Clyde82> ralph fiennes
+23:07:41''838 <Califa> ralph fiennes
+23:07:41''839 <vornoff> ralph fienes
+23:07:42''570 <Kurage> ralph hfiennes
+23:07:42''659 <seo_d|^_^|b> ralph fiennes
+23:07:42''823 <Saga_Noren> 0,6>>>LABLANCO2,0 scratchea
+23:07:43''135 <Aletheia> ralph fiennes
+23:07:44''282 <francinco> buena
+23:07:44''337 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 01''49
+23:07:45''682 <Aletheia> oleee
+23:07:45''839 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''58
+23:07:47''353 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''76
+23:07:48''855 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''85
+23:07:49''163 <Dani_1026> anda, y yo pensando en el nombre del personaje
+23:07:49''369 <seo_d|^_^|b> glevvvvv daniiiiiiiiiii
+23:07:49''983 <Jeronimo> ah, ahora leo lo de "en la ficcion" xDDDDDD
+23:07:50''362 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''85
+23:07:51''867 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''93
+23:07:52''489 <seo_d|^_^|b> jerooooooooo
+23:07:53''243 <Jeronimo> bien glev, dani!
+23:07:53''371 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>CALIFA por 0,1 00''03
+23:07:54''840 <Dani_1026> Amon qué era?
+23:07:56''387 <Saga_Noren> 2,0 La buena: 0,4 RALPH FIENNES2,0 Mandada por: PEPEISBERT
+23:07:56''462 <Jeronimo> amos califa, gog o go !
+23:07:57''561 <seo_d|^_^|b> ouch califa
+23:07:58''191 <Dani_1026> Amon Goeth o algo así
+23:07:58''271 <lablanco> amon goeth
+23:07:59''649 <Dani_1026> eso
+23:08:00''282 <Jeronimo> enga Kurage, estornuda ya
+23:08:01''544 <Califa> x.x
+23:08:05''923 <Fragile> rarete no decir en qué peli
+23:08:07''282 <Dani_1026> vamos, Califa
+23:08:08''713 <seo_d|^_^|b> banzaiiiiiiii
+23:08:11''170 <Kurage> no, no estoy estornudando hoy
+23:08:11''425 <Saga_Noren> 0,1 Pregunta: 0,4 10 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:08:13''230 <Saga_Noren> 8,3 HISTORIA0,1 DINASTÍA FUNDADA EN 1392 QUE REINÓ EN LA PENÍNSULA DE COREA HASTA 18974,0 ( 1 palabra )
+23:08:16''042 <PadovanO> han
+23:08:16''458 <Glevion> wong
+23:08:16''639 <PadovanO> san
+23:08:16''934 <Jeronimo> han
+23:08:17''013 <Glevion> han
+23:08:17''014 <Kurage> han
+23:08:17''094 <Aletheia> han
+23:08:17''096 <Fragile> han
+23:08:17''096 <francinco> han
+23:08:17''097 <AlaskaYoung> han
+23:08:17''192 <Dani_1026> han
+23:08:17''193 <vornoff> han
+23:08:17''194 <lablanco> han
+23:08:17''195 <Berkowitz> han
+23:08:17''245 <Saga_Noren> 0,14 xxxxxx
+23:08:17''280 <seo_d|^_^|b> han
+23:08:17''357 <Califa> hang
+23:08:17''449 <Jeronimo> wong
+23:08:17''451 <padel_lobb> ,omgjam
+23:08:17''530 <Dani_1026> wong
+23:08:17''532 <Aletheia> wong
+23:08:17''633 <AlaskaYoung> wong
+23:08:17''634 <PadovanO> wong
+23:08:17''635 <vornoff> wong
+23:08:17''636 <Fragile> wong
+23:08:17''636 <Glevion> san
+23:08:17''716 <Kurage> wong
+23:08:17''717 <lablanco> wong
+23:08:17''718 <seo_d|^_^|b> wong
+23:08:17''798 <Clyde82> waong
+23:08:17''799 <Berkowitz> wong
+23:08:17''800 <francinco> wong
+23:08:17''801 <Califa> wong
+23:08:17''802 <Ale> han
+23:08:18''151 <Ale> wong
+23:08:18''233 <lablanco> san
+23:08:18''314 <cosiquina> wong
+23:08:18''396 <vornoff> song
+23:08:18''397 <AlaskaYoung> qan
+23:08:18''479 <PadovanO> wang
+23:08:18''564 <Clyde82> hang
+23:08:19''067 <cosiquina> sang
+23:08:19''791 <Berkowitz> wang
+23:08:19''970 <Aletheia> wang
+23:08:20''134 <Ale> hang
+23:08:20''214 <francinco> quan
+23:08:20''260 <Saga_Noren> 0,14 xOxxOx
+23:08:20''363 <Berkowitz> sang
+23:08:20''447 <Califa> qiang
+23:08:20''532 <Ale> sang
+23:08:20''646 <cosiquina> wuan
+23:08:20''887 <Clyde82> machong
+23:08:20''965 <francinco> hang
+23:08:21''045 <Aletheia> sang
+23:08:21''807 <Ale> qlang
+23:08:22''119 <AlaskaYoung> sonyon
+23:08:22''426 <PadovanO> bombon
+23:08:22''571 <Jeronimo> machon
+23:08:22''955 <francinco> machong
+23:08:23''031 <AlaskaYoung> yonyon
+23:08:23''166 <Glevion> sonyon
+23:08:23''245 <Kurage> kohong XD
+23:08:23''246 <lablanco> common
+23:08:23''360 <Dani_1026> sonyhohn
+23:08:23''459 <Ale> sonyon
+23:08:23''546 <Aletheia> sonyon
+23:08:23''547 <Clyde82> sonyon
+23:08:23''548 <cosiquina> honso
+23:08:23''630 <vornoff> sonyon
+23:08:23''712 <Glevion> bombon
+23:08:23''795 <seo_d|^_^|b> sonyon
+23:08:23''797 <Califa> sonyonolb
+23:08:23''896 <Jeronimo> sanyon
+23:08:23''979 <AlaskaYoung> wonyon
+23:08:24''064 <padel_lobb> monson
+23:08:24''260 <Saga_Noren> 0,14 xOxEOx
+23:08:24''349 <vornoff> bombon
+23:08:24''427 <Clyde82> bombon
+23:08:24''428 <francinco> sonyon
+23:08:24''715 <Berkowitz> sonyon
+23:08:24''797 <bobonita> sonyon
+23:08:24''878 <AlaskaYoung> jonwyon
+23:08:24''964 <PadovanO> sonyon
+23:08:25''230 <Ale> sonyon
+23:08:25''356 <Jeronimo> monson
+23:08:25''522 <Glevion> soneon
+23:08:25''845 <Ale> monson
+23:08:25''992 <Clyde82> coleon
+23:08:26''078 <Aletheia> wodedon
+23:08:26''079 <Kurage> sonyeon
+23:08:26''364 <francinco> wonseon
+23:08:26''445 <Califa> mo
+23:08:26''550 <vornoff> joseonm
+23:08:26''551 <PadovanO> soyeon
+23:08:26''632 <Dani_1026> hogeon
+23:08:26''716 <AlaskaYoung> soneon
+23:08:26''854 <cosiquina> honeo
+23:08:27''055 <Aletheia> sonenon
+23:08:27''146 <Clyde82> modeon
+23:08:27''230 <Califa> soneno
+23:08:27''232 <Glevion> woneon
+23:08:27''464 <Dani_1026> soyeon
+23:08:27''544 <AlaskaYoung> coleon
+23:08:27''629 <Ale> sonen
+23:08:27''714 <Fragile> sonseon
+23:08:27''715 <francinco> monseon
+23:08:27''716 <vornoff> joseon
+23:08:27''895 <Glevion> hogeno
+23:08:28''091 <Dani_1026> sogeon
+23:08:28''177 <PadovanO> sojeon
+23:08:28''263 <Califa> soneon
+23:08:28''345 <Jeronimo> sonyon
+23:08:28''427 <bobonita> hogeon
+23:08:28''514 <cosiquina> moneo
+23:08:28''515 <Berkowitz> woyeon
+23:08:28''517 <Ale> hogeon
+23:08:28''595 <Aletheia> soyeon
+23:08:28''676 <Glevion> coleon
+23:08:28''764 <AlaskaYoung> holenon
+23:08:28''844 <Kurage> soyeon
+23:08:29''005 <Jeronimo> joseon
+23:08:29''093 <francinco> honseon
+23:08:29''177 <Ale> honeo
+23:08:29''487 <AlaskaYoung> jogeon
+23:08:29''559 <Saga_Noren> 0,6>>>VORNOFF4,0 acea
+23:08:29''658 <Aletheia> sojeon
+23:08:30''226 <bobonita> sojonn
+23:08:30''314 <PadovanO> honeon
+23:08:30''315 <Dani_1026> hoyeon
+23:08:30''316 <cosiquina> honseo
+23:08:30''317 <Jeronimo> loseon
+23:08:30''391 <Berkowitz> hoyeon
+23:08:30''747 <Kurage> woyeno
+23:08:30''875 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>JERONIMO por 0,1 00''46
+23:08:31''045 <Ale> woneon
+23:08:31''407 <lablanco> oleeee
+23:08:31''553 <seo_d|^_^|b> bien
+23:08:31''740 <francinco> buena
+23:08:31''920 <Jeronimo> bien pues xD
+23:08:32''492 <Aletheia> oleee vornoff
+23:08:32''780 <bobonita> olee
+23:08:33''267 <Dani_1026> lástima, Jeronimo
+23:08:33''909 <Saga_Noren> 2,0 Las buenas: 0,4 JOSEON, CHOSON2,0 Mandada por: SUBMARIN
+23:08:35''667 <Kurage> mira, casi
+23:08:36''581 <Jeronimo> joder, casi la pillo y todo
+23:08:37''236 <Kurage> choson mola
+23:08:37''815 <Dani_1026> chochón
+23:08:39''780 <lablanco> joseon parece vasco
+23:08:42''505 <Califa> parece vasco
+23:08:44''216 <Califa> eso
+23:08:44''984 <Kurage> fernandez matxin
+23:08:45''073 <seo_d|^_^|b> josé-on
+23:08:45''153 <Califa> :D
+23:08:45''920 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:08:46''921 <Saga_Noren> 0,1 8 1,0·1,0DANI_10261,0–JERONIMO1,0–LABLANCO1,0–
+23:08:47''838 <Jeronimo> matxin
+23:08:48''437 <Saga_Noren> 0,1 7 1,0·1,0GLEVION1,0–
+23:08:49''203 <Jeronimo> xDDDDd
+23:08:49''948 <Saga_Noren> 0,1 6 1,0·1,0CLYDE821,0–PADOVANO1,0–
+23:08:50''852 <Kurage> xD
+23:08:51''451 <Saga_Noren> 0,1 5 1,0·1,0ALASKAYOUNG1,0–
+23:08:52''969 <Saga_Noren> 0,1 4 1,0·1,0KURAGE1,0–VORNOFF1,0–
+23:08:54''476 <Saga_Noren> 0,1 3 1,0·1,0ALETHEIA1,0–BOBONITA1,0–COSIQUINA1,0–FRANCINCO1,0–PADEL_LOBB1,0–SEO_D|^_^|B1,0–
+23:08:55''984 <Saga_Noren> 0,1 2 1,0·1,0BERKOWITZ1,0–CALIFA1,0–
+23:08:56''500 <Kurage> qué crisis
+23:08:57''499 <Saga_Noren> 0,1 1 1,0·1,0FRAGILE1,0–
+23:08:58''291 <Dani_1026> Glevion, pringao
+23:09:01''547 <Califa> los chuletones de la carniceria de joseon
+23:09:01''690 <Glevion> xD
+23:09:01''795 <seo_d|^_^|b> vaos berko y caliiiii 
+23:09:01''963 <Jeronimo> existencial?=
+23:09:02''024 <Saga_Noren> 0,1 Pregunta: 0,4 11 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:09:03''831 <Saga_Noren> 4,15 FÍSICA-QUÍMICA0,1 ¿CÓMO SE CONSIDERA, DESDE UN PUNTO DE VISTA ELECTRONICO, AL ELEMENTO QUE CEDE FACILMENTE ELECTRONES Y NO TIENE TENDENCIA A GANARLOS?4,0 ( 1 palabra )
+23:09:07''086 <Glevion> acido
+23:09:07''317 <Glevion> base
+23:09:07''407 <AlaskaYoung> base
+23:09:07''612 <Kurage> base
+23:09:07''849 <Saga_Noren> 0,14 xxxxx
+23:09:07''869 <Jeronimo> dador
+23:09:07''949 <padel_lobb> ,etañ
+23:09:08''029 <lablanco> donor
+23:09:08''138 <AlaskaYoung> metal
+23:09:08''223 <Kurage> acido
+23:09:08''225 <PadovanO> acido
+23:09:08''301 <Clyde82> acido
+23:09:08''384 <vornoff> acido
+23:09:08''385 <Califa> acido
+23:09:08''386 <Dani_1026> acido
+23:09:08''387 <francinco> acido
+23:09:08''387 <Aletheia> acido
+23:09:08''466 <bobonita> acido
+23:09:08''468 <Fragile> base
+23:09:08''588 <cosiquina> acido
+23:09:08''671 <Dani_1026> base
+23:09:08''752 <Clyde82> base
+23:09:08''764 <AlaskaYoung> acido
+23:09:08''765 <vornoff> base
+23:09:08''831 <Califa> base
+23:09:08''833 <Jeronimo> acido
+23:09:08''912 <francinco> base
+23:09:08''913 <Aletheia> base
+23:09:09''002 <lablanco> aceptor
+23:09:09''100 <Dani_1026> dador
+23:09:09''182 <Fragile> acido
+23:09:09''183 <PadovanO> base
+23:09:09''266 <Jeronimo> base
+23:09:09''344 <seo_d|^_^|b> acido
+23:09:09''423 <cosiquina> base
+23:09:09''503 <bobonita> base
+23:09:09''584 <Ale> acido
+23:09:09''666 <Berkowitz> base
+23:09:09''747 <francinco> metal
+23:09:09''749 <PadovanO> metal
+23:09:09''839 <Clyde82> acido
+23:09:10''131 <Ale> base
+23:09:10''427 <Aletheia> acido
+23:09:10''429 <Dani_1026> aceptor
+23:09:10''633 <Glevion> metal
+23:09:10''718 <Kurage> metal
+23:09:10''798 <Califa> metal
+23:09:10''879 <seo_d|^_^|b> metal
+23:09:10''966 <bobonita> aceptor
+23:09:10''967 <padel_lobb> metal
+23:09:11''046 <Aletheia> metla
+23:09:11''047 <Fragile> metal
+23:09:11''128 <cosiquina> metal
+23:09:11''154 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:09:11''362 <Ale> aceptor
+23:09:11''450 <Glevion> aceptor
+23:09:12''039 <padel_lobb> acido
+23:09:12''201 <Dani_1026> metal
+23:09:12''663 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''60
+23:09:12''820 <Aletheia> b
+23:09:14''188 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''61
+23:09:15''703 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>GLEVION por 0,1 00''50
+23:09:18''321 <seo_d|^_^|b> nos dieron
+23:09:18''521 <Aletheia> olee esos tres
+23:09:18''721 <Saga_Noren> 2,0 La buena: 0,4 METAL2,0 Mandada por: LOMESTRE
+23:09:19''029 <Jeronimo> ay glev, vamos!
+23:09:19''584 <Kurage> Jeronimo, en todos los sentidos, sí
+23:09:20''562 <lablanco> #revisar 11
+23:09:23''746 <Dani_1026> vamos, Glevion
+23:09:23''858 <seo_d|^_^|b> vamos kamisssss
+23:09:24''502 <lablanco> #revisar 11 a ver
+23:09:25''958 <Clyde82> bien ahí
+23:09:30''096 <Jeronimo> dale otra revision, no te cortes
+23:09:30''514 <Jeronimo> xd
+23:09:30''725 <Saga_Noren> 2,14 Puntuación de equipos
+23:09:31''738 <Saga_Noren> 2,14 1º 0,1 44 0,6LIDERES
+23:09:32''682 <Kurage> ni con el dopping
+23:09:32''938 <Saga_Noren> 2,14 2º 0,1 38 4,1KAMIKAZES
+23:09:34''179 <padel_lobb> ,etañ = metal
+23:09:36''014 <Jeronimo> enga kamis, vamos!
+23:09:36''402 <lablanco> la primera dio error
+23:09:37''175 <Saga_Noren> 0,1 Pregunta: 0,4 12 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:09:38''745 <Jeronimo> ah
+23:09:38''989 <Saga_Noren> 3,8 GASTRONOMÍA0,1 SALSA HECHA DE 3/4 DE ACEITE Y 1/4 PARTE DE VINAGRE Y SAL4,0 ( 1 palabra )
+23:09:41''193 <Glevion> vinagreta
+23:09:41''560 <AlaskaYoung> vinagreta
+23:09:41''659 <Clyde82> vinagreta
+23:09:41''836 <lablanco> mayonesa
+23:09:42''106 <vornoff> vinagreta
+23:09:42''190 <Aletheia> vinagreta
+23:09:42''191 <Kurage> vinagreta
+23:09:42''533 <cosiquina> alioli
+23:09:42''627 <Fragile> vinagreta
+23:09:42''720 <Dani_1026> vinagreta
+23:09:42''804 <Califa> vinagreta
+23:09:42''806 <padel_lobb> añlioli
+23:09:42''807 <Berkowitz> vinagreta
+23:09:42''887 <PadovanO> vinagreta
+23:09:42''888 <lablanco> vonagreta
+23:09:43''004 <vornoff> mayonesa
+23:09:43''092 <Glevion> mayonesa
+23:09:43''174 <francinco> vinagreta
+23:09:43''255 <bobonita> vinagreta
+23:09:43''256 <AlaskaYoung> mayonesa
+23:09:43''257 <Jeronimo> vinagreta
+23:09:43''337 <Dani_1026> mayonesa
+23:09:43''423 <Clyde82> maonesa
+23:09:43''534 <seo_d|^_^|b> vinagreta
+23:09:44''123 <Glevion> alioli
+23:09:44''201 <Saga_Noren> 4,1>>>GLEVION2,0 scratchea
+23:09:44''267 <Dani_1026> alioli
+23:09:45''348 <cosiquina> vinagreta
+23:09:45''719 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''36
+23:09:46''443 <seo_d|^_^|b> glevvvv 
+23:09:46''992 <Jeronimo> bien gleeev
+23:09:47''234 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 00''46
+23:09:47''244 <Dani_1026> bien, Glevion
+23:09:47''757 <padel_lobb> vinagreta
+23:09:48''750 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 00''91
+23:09:50''253 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 00''99
+23:09:50''963 <Kurage> las necesito de este nivel hoy, Jeronimo
+23:09:51''075 <Jeronimo> espero no llevarme el palo, voy a estar apurado
+23:09:51''767 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''99
+23:09:53''283 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''43
+23:09:53''607 <Dani_1026> eso le pones a las viejas?
+23:09:54''798 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''52
+23:09:55''347 <Jeronimo> Kurageeeeeeeeeee oeoeoeoe
+23:09:56''315 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''61
+23:09:57''832 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''61
+23:09:59''344 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''69
+23:09:59''528 <Jeronimo> bien fra, Dani_1026, Califa, berko!
+23:09:59''953 <seo_d|^_^|b> kurageeee fragilee daniiiiii califaaaaa berkooooooo
+23:10:00''159 <Glevion> viejas avinagradas
+23:10:00''235 <Jeronimo> jaja
+23:10:00''863 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''98
+23:10:02''377 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>BOBONITA por 0,1 00''07
+23:10:02''808 <lablanco> primer error de dedos, entraba de sobra
+23:10:04''073 <seo_d|^_^|b> ouch bobo
+23:10:04''601 <bobonita> enga ya
+23:10:05''380 <Saga_Noren> 2,0 La buena: 0,4 VINAGRETA2,0 Mandada por: ROLO
+23:10:05''514 <Jeronimo> ni eso :( xD
+23:10:07''342 <Jeronimo> bien bobo, vamos!
+23:10:07''430 <seo_d|^_^|b> vinagreta vinagreta
+23:10:08''979 <Aletheia> vamos lablanco
+23:10:09''104 <padel_lobb> vinagreta
+23:10:16''407 <Dani_1026> venga, Jeronimo, que tenemos que quedar por encima de cierto individuo
+23:10:20''446 <Saga_Noren> 0,1 Pregunta: 0,4 13 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:10:21''630 <Jeronimo> por decirlo finamente
+23:10:22''258 <Saga_Noren> 11,10 MITOLOGÍA0,1 ¿QUIÉN ERA EL ABUELO DE AYAX?4,0 ( 1 palabra )
+23:10:24''205 <AlaskaYoung> pino
+23:10:24''852 <Jeronimo> pollux
+23:10:24''945 <padel_lobb> paris
+23:10:25''025 <seo_d|^_^|b> cronos
+23:10:25''282 <Dani_1026> jason
+23:10:25''366 <Glevion> pino
+23:10:25''443 <PadovanO> pino
+23:10:25''444 <Aletheia> pino
+23:10:25''526 <Ale> pino
+23:10:25''609 <cosiquina> priamo
+23:10:25''611 <francinco> pinoj
+23:10:25''840 <Jeronimo> pino
+23:10:26''024 <Glevion> pollux
+23:10:26''109 <PadovanO> paris
+23:10:26''110 <Aletheia> paris
+23:10:26''111 <Dani_1026> pollux
+23:10:26''272 <Saga_Noren> 0,14 xxxx
+23:10:26''303 <Clyde82> cronos
+23:10:26''457 <Jeronimo> paris
+23:10:26''547 <Glevion> cronos
+23:10:26''627 <francinco> polluz
+23:10:26''713 <cosiquina> cronos
+23:10:26''792 <bobonita> pollux
+23:10:26''793 <padel_lobb> pollux
+23:10:26''875 <Berkowitz> pollux
+23:10:26''876 <AlaskaYoung> pollux
+23:10:26''957 <Dani_1026> polux
+23:10:26''959 <Ale> pollux
+23:10:27''055 <Kurage> pollux
+23:10:27''057 <Califa> polux
+23:10:27''143 <seo_d|^_^|b> polux
+23:10:27''257 <Jeronimo> cronos
+23:10:27''345 <Clyde82> priamo
+23:10:27''464 <Dani_1026> cronos
+23:10:27''692 <Ale> paris
+23:10:27''774 <Glevion> ayax
+23:10:27''858 <cosiquina> zeus
+23:10:27''946 <PadovanO> poyo
+23:10:27''947 <Aletheia> crno
+23:10:28''030 <AlaskaYoung> hera
+23:10:28''124 <Aletheia> s
+23:10:28''207 <vornoff> zeus
+23:10:28''293 <francinco> cronos
+23:10:28''486 <bobonita> zeus
+23:10:28''574 <AlaskaYoung> zeus
+23:10:28''787 <Glevion> zeus
+23:10:28''875 <Aletheia> ayax
+23:10:28''877 <Clyde82> zeus
+23:10:28''973 <Kurage> zeus
+23:10:29''057 <Califa> hera
+23:10:29''142 <seo_d|^_^|b> zeus
+23:10:29''143 <Berkowitz> prok
+23:10:29''224 <lablanco> zeus
+23:10:29''289 <Saga_Noren> 0,14 xAxx
+23:10:29''307 <Glevion> hera
+23:10:29''485 <vornoff> hera
+23:10:29''689 <Jeronimo> zesuu
+23:10:29''774 <Dani_1026> zefus
+23:10:29''855 <Aletheia> pooyo
+23:10:29''856 <francinco> zeus
+23:10:29''857 <PadovanO> zeus
+23:10:30''006 <Clyde82> ay
+23:10:30''092 <Califa> zeus
+23:10:30''194 <Ale> zeus
+23:10:30''345 <Aletheia> zeus
+23:10:30''722 <Ale> hera
+23:10:30''807 <AlaskaYoung> jato
+23:10:30''808 <PadovanO> paco
+23:10:31''105 <seo_d|^_^|b> jano
+23:10:31''193 <AlaskaYoung> lato
+23:10:31''276 <Dani_1026> jano
+23:10:31''358 <padel_lobb> jano
+23:10:31''745 <PadovanO> jato
+23:10:31''826 <Jeronimo> hera
+23:10:31''908 <Aletheia> paco
+23:10:32''148 <seo_d|^_^|b> paco
+23:10:32''223 <Glevion> jato
+23:10:32''225 <vornoff> jano
+23:10:32''226 <Kurage> jano
+23:10:32''309 <Clyde82> jano
+23:10:32''310 <Jeronimo> jano
+23:10:32''311 <Califa> jano
+23:10:32''389 <lablanco> jano
+23:10:32''391 <Fragile> jano
+23:10:32''392 <PadovanO> jano
+23:10:32''480 <Aletheia> lato
+23:10:32''482 <AlaskaYoung> jano
+23:10:32''483 <Berkowitz> jano
+23:10:32''579 <padel_lobb> lato
+23:10:32''659 <bobonita> lato
+23:10:32''660 <Ale> jano
+23:10:32''739 <Glevion> jano
+23:10:32''741 <cosiquina> jano
+23:10:32''742 <francinco> jato
+23:10:33''030 <Aletheia> jato
+23:10:33''305 <Saga_Noren> 0,14 xAxO
+23:10:33''331 <padel_lobb> paco
+23:10:33''506 <Califa> jato
+23:10:33''588 <francinco> lano
+23:10:33''674 <Fragile> jato
+23:10:33''921 <Clyde82> lato
+23:10:34''007 <seo_d|^_^|b> lato
+23:10:34''009 <Aletheia> jano
+23:10:34''010 <Ale> pano
+23:10:34''176 <Berkowitz> jato
+23:10:34''277 <cosiquina> lato
+23:10:34''450 <Kurage> lato
+23:10:34''541 <Jeronimo> pato
+23:10:34''699 <Ale> paco
+23:10:34''870 <AlaskaYoung> mayo
+23:10:34''971 <Califa> lato
+23:10:35''056 <Clyde82> lazo
+23:10:35''058 <Glevion> lato
+23:10:35''059 <PadovanO> baco
+23:10:35''060 <Kurage> lado
+23:10:35''147 <seo_d|^_^|b> baco
+23:10:35''223 <padel_lobb> hago
+23:10:35''225 <francinco> paco
+23:10:35''226 <Aletheia> lato
+23:10:35''227 <vornoff> lato
+23:10:35''563 <Glevion> pato
+23:10:35''641 <Ale> jato
+23:10:35''722 <Clyde82> pato
+23:10:35''723 <AlaskaYoung> payo
+23:10:35''945 <PadovanO> mayo
+23:10:36''024 <francinco> pato
+23:10:36''025 <vornoff> mayo
+23:10:36''026 <Glevion> mato
+23:10:36''122 <Ale> mayo
+23:10:36''205 <Jeronimo> lato
+23:10:36''207 <lablanco> lato
+23:10:36''288 <AlaskaYoung> cayo
+23:10:36''372 <Dani_1026> lato
+23:10:36''456 <bobonita> caco
+23:10:36''457 <Glevion> mayo
+23:10:36''458 <seo_d|^_^|b> hago
+23:10:36''542 <Califa> mato
+23:10:36''629 <francinco> hago
+23:10:36''710 <padel_lobb> baco
+23:10:36''796 <Aletheia> baco
+23:10:36''875 <Jeronimo> layo
+23:10:36''954 <Glevion> bayo
+23:10:36''956 <Ale> laco
+23:10:36''957 <vornoff> payo
+23:10:37''035 <Clyde82> baco
+23:10:37''136 <seo_d|^_^|b> payo
+23:10:37''263 <Fragile> payo
+23:10:37''319 <Saga_Noren> 0,14 EAxO
+23:10:37''339 <Glevion> baco
+23:10:37''421 <PadovanO> lato
+23:10:37''422 <cosiquina> mayo
+23:10:37''423 <francinco> mayo
+23:10:37''424 <Dani_1026> cayo
+23:10:37''506 <vornoff> cayo
+23:10:37''585 <lablanco> caco
+23:10:37''587 <Aletheia> cayo
+23:10:37''758 <AlaskaYoung> baco
+23:10:37''859 <Jeronimo> maco
+23:10:37''943 <Clyde82> caco
+23:10:38''023 <Califa> baco
+23:10:38''104 <Kurage> mayo
+23:10:38''105 <vornoff> bayo
+23:10:38''265 <francinco> baco
+23:10:38''430 <Ale> cayo
+23:10:38''520 <vornoff> bCO
+23:10:38''522 <Aletheia> payo
+23:10:38''603 <Dani_1026> eaco
+23:10:38''688 <Glevion> ealo
+23:10:38''806 <AlaskaYoung> eaco
+23:10:38''888 <bobonita> eaco
+23:10:38''971 <Ale> payo
+23:10:38''973 <Califa> rfa
+23:10:38''974 <lablanco> eaco
+23:10:38''975 <seo_d|^_^|b> eato
+23:10:38''976 <Jeronimo> eaco
+23:10:39''062 <Dani_1026> easo
+23:10:39''140 <PadovanO> easo
+23:10:39''141 <francinco> eato
+23:10:39''142 <Aletheia> ealo
+23:10:39''143 <Glevion> eaco
+23:10:39''221 <Fragile> easo
+23:10:39''304 <Kurage> eato
+23:10:39''306 <Clyde82> eato
+23:10:39''307 <Berkowitz> earo
+23:10:39''307 <cosiquina> eaco
+23:10:39''477 <vornoff> EAWO
+23:10:39''563 <Glevion> eato
+23:10:39''639 <Califa> earo
+23:10:39''722 <Jeronimo> eano
+23:10:39''723 <padel_lobb> easo
+23:10:39''811 <Aletheia> eayo
+23:10:39''888 <seo_d|^_^|b> easo
+23:10:39''981 <Clyde82> easo
+23:10:40''071 <Glevion> easo
+23:10:40''072 <Berkowitz> easo
+23:10:40''073 <lablanco> eano
+23:10:40''152 <Ale> baco
+23:10:40''153 <Kurage> eaco
+23:10:40''154 <PadovanO> eaco
+23:10:40''155 <AlaskaYoung> eaoso
+23:10:40''237 <vornoff> EASO
+23:10:40''320 <francinco> easo
+23:10:40''405 <Califa> easo
+23:10:40''496 <bobonita> eato
+23:10:40''629 <Clyde82> earo
+23:10:40''706 <Jeronimo> eado
+23:10:40''708 <lablanco> eamo
+23:10:40''709 <cosiquina> eano
+23:10:40''790 <Fragile> eato
+23:10:40''872 <Aletheia> eamo
+23:10:40''953 <Glevion> earo
+23:10:41''036 <Berkowitz> eato
+23:10:41''122 <Kurage> eano
+23:10:41''203 <Ale> eao
+23:10:41''288 <padel_lobb> eato
+23:10:41''290 <Dani_1026> eano
+23:10:41''381 <vornoff> easto
+23:10:41''471 <AlaskaYoung> easo
+23:10:41''473 <Jeronimo> easo
+23:10:41''474 <Clyde82> eamo
+23:10:41''568 <Aletheia> eano
+23:10:41''617 <Saga_Noren> 4,1>>>DANI_10262,0 scratchea
+23:10:41''658 <Glevion> eano
+23:10:41''660 <seo_d|^_^|b> eano
+23:10:41''661 <Berkowitz> ealo
+23:10:41''738 <cosiquina> ealo
+23:10:41''821 <bobonita> eaclo
+23:10:41''822 <Ale> easo
+23:10:42''051 <Califa> eatoea
+23:10:42''137 <Glevion> eamo
+23:10:42''226 <Aletheia> eato
+23:10:42''304 <vornoff> eato
+23:10:42''306 <Kurage> easo
+23:10:42''389 <lablanco> eso
+23:10:42''487 <Berkowitz> eano
+23:10:42''604 <Ale> eato
+23:10:42''823 <Clyde82> eano
+23:10:43''023 <Ale> eano
+23:10:43''135 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''20
+23:10:43''186 <cosiquina> eaco
+23:10:43''464 <lablanco> easo
+23:10:43''946 <seo_d|^_^|b> daniiiiiiiiiiiiiiiii
+23:10:44''649 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 00''28
+23:10:45''213 <Jeronimo> bien aguantado, bot
+23:10:46''149 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''37
+23:10:46''937 <seo_d|^_^|b> bobooooo 
+23:10:47''667 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 00''37
+23:10:47''900 <Jeronimo> oles dani, bobo!
+23:10:48''275 <Dani_1026> La Bella Easo
+23:10:49''180 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''53
+23:10:50''683 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 00''70
+23:10:51''300 <seo_d|^_^|b> jeroooooo glevvvvvvv 
+23:10:51''935 <Jeronimo> Glevion oles
+23:10:52''198 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''54
+23:10:53''699 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''55
+23:10:54''344 <seo_d|^_^|b> kurageeeee 
+23:10:56''731 <Saga_Noren> 2,0 Las buenas: 0,4 EACO, AIAKOS, AIACOS2,0 Mandada por: SEBOSIN
+23:10:57''336 <Jeronimo> bien kurage, bien pillada
+23:11:02''925 <Kurage> Dani_1026, Jeronimo solo tiene que quedar por encima de mí, y eso no lo va a tener complicado hoy, parece
+23:11:06''120 <Jeronimo> de ahi vienen los celiacos
+23:11:08''745 <Saga_Noren> 2,14 Puntuación de equipos
+23:11:09''760 <Saga_Noren> 2,14 1º 0,1 54 0,6LIDERES
+23:11:10''046 <Kurage> qué malo xD
+23:11:10''977 <Saga_Noren> 2,14 2º 0,1 49 4,1KAMIKAZES
+23:11:11''720 <Dani_1026> genocidio, Jeronimo
+23:11:12''890 <Kurage> ese sale en el telediario
+23:11:13''306 <seo_d|^_^|b> vamos kamisssss
+23:11:13''740 <Kurage> verás
+23:11:14''987 <Jeronimo> al humor?
+23:11:15''233 <Saga_Noren> 0,1 Pregunta: 0,4 14 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:11:15''936 <Jeronimo> xD
+23:11:17''041 <Saga_Noren> 1,15 INFORMÁTICA0,1 SOFTWARE: ¿CON QUÉ COMANDO SE ABRE DIRECTAMENTE EL PANEL DE CONTROL DE WINDOWS DESDE LA CONSOLA, SIN QUE TENGAS QUE ANDAR BUSCÁNDOLO?4,0 ( 2 palabras )
+23:11:21''057 <Saga_Noren> 0,14 xxxxxxx xxxxx
+23:11:21''169 <AlaskaYoung> control panel
+23:11:22''305 <lablanco> control panel
+23:11:22''485 <Jeronimo> windows panel
+23:11:22''700 <francinco> control panel
+23:11:22''905 <seo_d|^_^|b> ctrol panel
+23:11:22''990 <Dani_1026> control panel
+23:11:22''992 <PadovanO> control panel
+23:11:22''993 <Kurage> open control
+23:11:23''296 <Glevion> control pajnel
+23:11:23''632 <Dani_1026> control
+23:11:23''709 <Ale> control panel
+23:11:24''159 <padel_lobb> control panle
+23:11:24''189 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:11:24''327 <cosiquina> ctrl panekl
+23:11:24''410 <Clyde82> control pannel
+23:11:24''521 <Dani_1026> windwos panel
+23:11:25''704 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''13
+23:11:25''939 <Aletheia> ole
+23:11:27''220 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''53
+23:11:27''252 <Kurage> viva yo a inventar
+23:11:27''704 <Dani_1026> a los celiacos, Jeronimo
+23:11:28''722 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''82
+23:11:28''891 <Glevion> joer tenía el puto teclado en la barra dej ugadores
+23:11:29''815 <Glevion> no sé por qué
+23:11:30''231 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''82
+23:11:30''525 <Jeronimo> vaya, no era windows
+23:11:31''451 <lablanco> menos mal que habia empezado a poner control
+23:11:31''545 <seo_d|^_^|b> daniiiiii 
+23:11:31''736 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>ALE por 0,1 00''54
+23:11:33''696 <seo_d|^_^|b> ouch ale
+23:11:34''753 <Saga_Noren> 2,0 La buena: 0,4 CONTROL PANEL2,0 Mandada por: NAKUPENDA
+23:11:34''973 <Dani_1026> vamos, Glevion, Ale
+23:11:36''865 <Jeronimo> por cotilla, glev
+23:11:41''903 <Jeronimo> oles dani, vamos ale, estamos mas cerca, animo!
+23:11:46''342 <Glevion> cierto, estaba revisando si ale estaba dormido
+23:11:46''716 <Glevion> xD
+23:11:49''784 <Saga_Noren> 0,1 Pregunta: 0,4 15 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:11:51''599 <Saga_Noren> 4,11 GEOGRAFÍA0,1 CUAL ES LA CIUDAD MAS POBLADA DE VIETNAM?4,0 ( 3 palabras )
+23:11:52''843 <Jeronimo> ya ves que no, pero habla poco :P
+23:11:53''971 <Dani_1026> ho chi minh
+23:11:54''049 <Glevion> ho chi minh
+23:11:54''297 <AlaskaYoung> ho chi minh
+23:11:54''609 <Ale> hanoi
+23:11:54''699 <vornoff> ho chi minh
+23:11:54''782 <Clyde82> ho chi minh
+23:11:54''784 <lablanco> ho chi minh
+23:11:55''212 <padel_lobb> ho chi min
+23:11:55''288 <cosiquina> ho chi minh
+23:11:55''748 <Kurage> ho chi mihn
+23:11:55''830 <Berkowitz> ho chi minh
+23:11:55''832 <Jeronimo> ho chi minbh
+23:11:55''915 <Califa> ho chi ming
+23:11:56''013 <PadovanO> ho chi minh
+23:11:56''096 <francinco> ho chi ming
+23:11:56''098 <Ale> ho chi minh
+23:11:56''179 <Aletheia> ho chi minh
+23:11:56''978 <Saga_Noren> 4,1>>>DANI_10262,0 scratchea
+23:11:57''236 <padel_lobb> ho chi minh
+23:11:57''746 <Aletheia> b
+23:11:58''494 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''07
+23:11:59''513 <Dani_1026> Saigón
+23:11:59''994 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''32
+23:12:00''395 <Jeronimo> se me colo una letra
+23:12:00''657 <seo_d|^_^|b> daniiiiiiiiiiiiii glevvvvvvv 
+23:12:01''509 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 00''72
+23:12:02''078 <Kurage> dónde va la puta h, dónde
+23:12:02''291 <lablanco> ahi si he estado, Dani_1026 
+23:12:02''625 <Jeronimo> bien dani, glev, oles ahi
+23:12:03''012 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 00''81
+23:12:04''523 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''81
+23:12:06''025 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''31
+23:12:07''527 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''85
+23:12:09''041 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>PADOVANO por 0,1 00''05
+23:12:09''688 <seo_d|^_^|b> berkooooooo 
+23:12:10''341 <Jeronimo> bien berko
+23:12:12''075 <Saga_Noren> 2,0 La buena: 0,4 HO CHI MINH2,0 Mandada por: SUBMARIN
+23:12:13''171 <Aletheia> aupa PadovanO
+23:12:13''266 <Dani_1026> lablanco, no me esperaba menos
+23:12:16''924 <Kurage> donde no la he puesto yo, ok
+23:12:17''007 <Glevion> lablanco: he estado
+23:12:24''085 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:12:24''694 <Dani_1026> la llamabas Saigón?
+23:12:25''088 <Saga_Noren> 0,1 12 1,0·1,0DANI_10261,0–
+23:12:26''602 <Saga_Noren> 0,1 11 1,0·1,0LABLANCO1,0–
+23:12:27''028 <lablanco> si claro
+23:12:28''117 <Saga_Noren> 0,1 10 1,0·1,0ALASKAYOUNG1,0–GLEVION1,0–PADOVANO1,0–
+23:12:28''648 <lablanco> mas facil
+23:12:29''634 <Saga_Noren> 0,1 9 1,0·1,0JERONIMO1,0–
+23:12:31''135 <Saga_Noren> 0,1 8 1,0·1,0CLYDE821,0–
+23:12:32''636 <Saga_Noren> 0,1 6 1,0·1,0FRANCINCO1,0–KURAGE1,0–VORNOFF1,0–
+23:12:34''150 <Saga_Noren> 0,1 5 1,0·1,0COSIQUINA1,0–
+23:12:34''607 <Clyde82> le preopusieron relaciones tres prostitutas en menos de dos minutos a lablanco
+23:12:35''652 <Saga_Noren> 0,1 4 1,0·1,0ALETHEIA1,0–BERKOWITZ1,0–BOBONITA1,0–
+23:12:36''341 <Jeronimo> joer, que bajon, no?
+23:12:37''168 <Saga_Noren> 0,1 3 1,0·1,0CALIFA1,0–PADEL_LOBB1,0–SEO_D|^_^|B1,0–
+23:12:38''683 <Saga_Noren> 0,1 2 1,0·1,0FRAGILE1,0–
+23:12:38''788 <lablanco> eso fue en shanghai
+23:12:40''555 <Dani_1026> anda
+23:12:42''033 <Clyde82> ah
+23:12:42''583 <Dani_1026> y aceptaste?
+23:12:43''218 <Saga_Noren> 0,1 Pregunta: 0,4 16 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:12:45''036 <Saga_Noren> 4,8 MISCELÁNEA0,1 (NAVEGACIÓN) EXTRAER EL AGUA DE UNA EMBARCACIÓN.4,0 ( 1 palabra )
+23:12:46''546 <Jeronimo> sanchez drago aprovecharia
+23:12:47''101 <PadovanO> achicar
+23:12:47''272 <AlaskaYoung> achicar
+23:12:47''422 <Dani_1026> drenar
+23:12:47''503 <Kurage> achicar
+23:12:47''716 <bobonita> achicar
+23:12:48''075 <Berkowitz> achicar
+23:12:48''164 <padel_lobb> achicar
+23:12:48''249 <Glevion> achicar
+23:12:48''330 <Clyde82> achicar
+23:12:48''332 <seo_d|^_^|b> apopar
+23:12:48''333 <Jeronimo> achicar
+23:12:48''334 <vornoff> dragar
+23:12:48''417 <Califa> achicar
+23:12:48''509 <lablanco> achicar
+23:12:48''510 <Fragile> achicar
+23:12:48''511 <Dani_1026> achicar
+23:12:48''584 <Aletheia> achicar
+23:12:48''694 <Ale> ahicar
+23:12:48''695 <francinco> achicar
+23:12:48''696 <Glevion> drenar
+23:12:48''788 <PadovanO> drenar
+23:12:48''866 <cosiquina> achicar
+23:12:49''097 <AlaskaYoung> drenar
+23:12:49''182 <Jeronimo> drenar
+23:12:49''273 <seo_d|^_^|b> achicar
+23:12:49''364 <padel_lobb> drenar
+23:12:49''640 <Glevion> apoyar
+23:12:50''039 <Califa> drenar
+23:12:50''112 <Saga_Noren> 0,6>>>PADOVANO2,0 scratchea
+23:12:50''140 <Ale> acicar
+23:12:50''216 <francinco> drenar
+23:12:50''300 <cosiquina> achicar
+23:12:50''522 <Glevion> apopoar
+23:12:50''815 <Ale> acicar
+23:12:51''272 <Dani_1026> avenar
+23:12:51''628 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''17
+23:12:51''714 <Ale> denar
+23:12:53''145 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''40
+23:12:54''660 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 00''61
+23:12:56''162 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 00''97
+23:12:57''674 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''06
+23:12:58''600 <seo_d|^_^|b> kurageee bobooooo berkooooooo 
+23:12:59''193 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''14
+23:13:00''693 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''22
+23:13:01''465 <seo_d|^_^|b> glevvvvvv 
+23:13:02''110 <Jeronimo> ien ese triooooo
+23:13:02''209 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''23
+23:13:03''709 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''31
+23:13:04''186 <seo_d|^_^|b> jerooooooooo
+23:13:05''225 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''40
+23:13:06''284 <Dani_1026> bobonita con el yate en Puerto Banús
+23:13:06''362 <seo_d|^_^|b> califaaaaaaa
+23:13:06''740 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''40
+23:13:07''017 <Jeronimo> oles glev, califa!
+23:13:08''242 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''41
+23:13:09''757 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''48
+23:13:10''328 <seo_d|^_^|b> fragileee daniiiiiiiiii 
+23:13:11''274 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''59
+23:13:11''545 <Jeronimo> bien ahi fragile, dani!
+23:13:12''789 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''76
+23:13:14''304 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>SEO_D|^_^|B por 0,1 00''18
+23:13:16''595 <Dani_1026> vamos, seo_d|^_^|b
+23:13:16''689 <bobonita> kaka
+23:13:17''305 <Saga_Noren> 2,0 Las buenas: 0,4 ACHICAR, DESAGUAR2,0 Mandada por: MALILA
+23:13:19''389 <Jeronimo> seo_d|^_^|b enga enga, p'arriba
+23:13:19''625 <Dani_1026> marinero en tierra
+23:13:29''319 <Saga_Noren> 2,14 Puntuación de equipos
+23:13:30''333 <Saga_Noren> 2,14 1º 0,1 71 0,6LIDERES
+23:13:31''549 <Saga_Noren> 2,14 2º 0,1 61 4,1KAMIKAZES
+23:13:34''512 <seo_d|^_^|b> vamosss
+23:13:35''475 <lablanco> Aletheia, 69er!!
+23:13:35''800 <Saga_Noren> 0,1 Pregunta: 0,4 17 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:13:36''809 <Jeronimo> enga, a un pleno a 0 estamos
+23:13:37''398 <Jeronimo> facil
+23:13:37''600 <Saga_Noren> 2,10 ARTE0,1 ¿QUIÉN PINTÓ "LA CARGA DE LOS MAMELUCOS" (1814)?4,0 ( 3 palabras )
+23:13:40''145 <Dani_1026> francisco de goya
+23:13:40''793 <Glevion> francisco de goya
+23:13:40''884 <AlaskaYoung> francisco de goya
+23:13:41''077 <Clyde82> francisco de goya
+23:13:41''165 <Kurage> goya francisco de
+23:13:41''248 <vornoff> goya francisco de
+23:13:41''335 <seo_d|^_^|b> francisco de goya
+23:13:41''336 <lablanco> FRANCISCO DE GOYA
+23:13:41''415 <padel_lobb> francisco de goya
+23:13:41''599 <PadovanO> francisco de goya
+23:13:41''747 <Califa> francisco de goya
+23:13:42''015 <cosiquina> goya francisco de
+23:13:42''138 <Fragile> francisco de goya
+23:13:42''272 <Jeronimo> franciso de goya
+23:13:42''550 <Aletheia> francisco de goya
+23:13:42''810 <Ale> francisco de gota
+23:13:43''147 <Saga_Noren> 4,1>>>DANI_10262,0 scratchea
+23:13:44''291 <lablanco> perdon
+23:13:44''661 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''64
+23:13:46''162 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''73
+23:13:46''367 <Ale> francisco de goya
+23:13:46''881 <seo_d|^_^|b> daniiiiiiiiiii glevvvvvvv 
+23:13:47''587 <Jeronimo> que prisas, joder
+23:13:47''678 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 00''93
+23:13:49''179 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''02
+23:13:49''308 <Aletheia> jajajaja lablanco
+23:13:50''269 <Jeronimo> bien dani-flash
+23:13:50''693 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''10
+23:13:51''433 <seo_d|^_^|b> kurageeeeee 
+23:13:51''792 <lablanco> maravilloso cuadro
+23:13:52''195 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''18
+23:13:52''379 <Jeronimo> oles glev, kur!
+23:13:53''711 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''19
+23:13:55''211 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''27
+23:13:55''260 <Jeronimo> ole seo, asi si!
+23:13:56''722 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''45
+23:13:58''226 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''60
+23:13:59''592 <bobonita> había puesto francincooooooooooooooo mierdaaaaaaaa, menos mal que no le he dao
+23:13:59''739 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''87
+23:14:00''608 <seo_d|^_^|b> califaaaaaaa 
+23:14:01''242 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''99
+23:14:02''757 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>ALETHEIA por 0,1 00''41
+23:14:03''281 <seo_d|^_^|b> fragileeeeee
+23:14:04''606 <Jeronimo> ole califa, bravo
+23:14:05''774 <Saga_Noren> 2,0 La buena: 0,4 FRANCISCO DE GOYA2,0 Mandada por: GLEVION
+23:14:06''767 <Jeronimo> Fragile asi se apuraaaaaa
+23:14:06''858 <seo_d|^_^|b> gogogo Kamis
+23:14:07''945 <Kurage> ups, Fragile, bien cerrado!
+23:14:12''762 <Jeronimo> francinco de goya xD
+23:14:15''375 <Kurage> xD
+23:14:15''811 <francinco> xdd
+23:14:17''811 <Jeronimo> que se siente?
+23:14:18''915 <Califa> jaa
+23:14:20''805 <Saga_Noren> 0,1 Pregunta: 0,4 18 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:14:21''423 <bobonita> horror
+23:14:22''619 <Saga_Noren> 11,10 MITOLOGÍA0,1 RELIGIÓN: ¿CÓMO SE LE LLAMABA A CADA UNA DE LAS MUJERES VÍRGENES Y ANCIANAS DEDICADAS AL SERVICIO DE LOS TEMPLOS ENTRE LOS ANTIGUOS INCAS, Y A CUYO CUIDADO ESTABAN LAS VÍRGENES DEL SOL?4,0 ( 1 palabra )
+23:14:22''732 <Jeronimo> jaja
+23:14:25''340 <lablanco> vestal
+23:14:26''625 <Glevion> vestal
+23:14:26''646 <Saga_Noren> 0,14 xxxxxxxx
+23:14:26''698 <Califa> vestal
+23:14:26''794 <Kurage> vestal
+23:14:26''795 <Jeronimo> vestal
+23:14:26''797 <Aletheia> vestal
+23:14:26''871 <Clyde82> vestal
+23:14:26''872 <PadovanO> vestales
+23:14:26''950 <Ale> vestasl
+23:14:26''952 <AlaskaYoung> vestal
+23:14:27''047 <francinco> vestgal
+23:14:27''134 <vornoff> vestal
+23:14:27''136 <Fragile> vestal
+23:14:27''137 <bobonita> vestal
+23:14:27''219 <padel_lobb> vestal
+23:14:27''221 <seo_d|^_^|b> vestalees
+23:14:27''302 <Berkowitz> vestal
+23:14:27''447 <Jeronimo> vestales
+23:14:27''901 <Ale> vestal
+23:14:27''984 <Glevion> vestales
+23:14:28''067 <AlaskaYoung> vestales
+23:14:28''214 <Kurage> vestales
+23:14:28''472 <bobonita> vestales
+23:14:28''550 <Califa> vestales
+23:14:28''721 <seo_d|^_^|b> vestales
+23:14:28''900 <Clyde82> vestales
+23:14:28''990 <padel_lobb> vestales
+23:14:29''100 <Ale> vestales
+23:14:29''232 <lablanco> incas incas
+23:14:29''407 <Dani_1026> incas
+23:14:29''497 <AlaskaYoung> hetairas
+23:14:29''665 <Saga_Noren> 0,14 xAxAxxxA
+23:14:29''740 <vornoff> hetairas
+23:14:29''941 <Aletheia> vestales
+23:14:30''514 <Jeronimo> in
+23:14:30''723 <Califa> he
+23:14:31''292 <Ale> etairas
+23:14:31''449 <AlaskaYoung> bayadera
+23:14:32''177 <PadovanO> madaelna
+23:14:32''602 <Ale> hetairas
+23:14:32''683 <Dani_1026> bayadera
+23:14:32''853 <Glevion> bayadera
+23:14:32''971 <bobonita> bayadera
+23:14:33''049 <vornoff> bayaderas
+23:14:33''050 <Jeronimo> bayaderas
+23:14:33''051 <seo_d|^_^|b> bayadera
+23:14:33''129 <Kurage> bayadera
+23:14:33''130 <Califa> bayadera
+23:14:33''132 <Fragile> bayadera
+23:14:33''217 <francinco> bayadera
+23:14:33''218 <Ale> bayadera
+23:14:33''299 <Aletheia> bayadera
+23:14:33''301 <PadovanO> bayadera
+23:14:33''385 <Clyde82> bayaderas
+23:14:33''553 <lablanco> bayadera
+23:14:33''682 <Saga_Noren> 0,14 xAxAxOxA
+23:14:33''909 <Jeronimo> madaleras
+23:14:33''911 <Glevion> madalena
+23:14:33''912 <Dani_1026> madalena
+23:14:34''036 <Ale> madaleina
+23:14:34''200 <cosiquina> bayaderas
+23:14:34''956 <Dani_1026> bayadora
+23:14:35''062 <Ale> bayaderia
+23:14:35''939 <PadovanO> mamacona
+23:14:36''017 <Aletheia> badayona
+23:14:36''708 <Dani_1026> baya
+23:14:36''787 <Califa> bayadora
+23:14:36''789 <Jeronimo> bayadona
+23:14:36''902 <Ale> bayadora
+23:14:37''024 <Glevion> mamacona
+23:14:37''291 <Aletheia> bayadera
+23:14:37''385 <lablanco> mamacona
+23:14:37''387 <Dani_1026> ammacona
+23:14:37''388 <AlaskaYoung> mamacona
+23:14:37''511 <seo_d|^_^|b> mamacona
+23:14:37''640 <padel_lobb> mamacona
+23:14:37''717 <Glevion> badayona
+23:14:37''807 <Dani_1026> mamacona
+23:14:37''885 <Califa> bayadona
+23:14:37''887 <Jeronimo> mamadona
+23:14:37''963 <Ale> mamacona
+23:14:38''072 <Kurage> mamacona
+23:14:38''352 <cosiquina> bayadoras
+23:14:38''700 <Jeronimo> mamacona
+23:14:38''785 <Aletheia> mamacona
+23:14:38''864 <francinco> mamacona
+23:14:38''944 <Saga_Noren> 0,6>>>PADOVANO2,0 scratchea
+23:14:39''276 <Dani_1026> bayadora
+23:14:39''475 <Califa> namacona
+23:14:40''007 <cosiquina> macaronas
+23:14:40''445 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''08
+23:14:41''005 <Aletheia> oleee paedo
+23:14:41''085 <lablanco> enorme PadovanO 
+23:14:41''179 <Jeronimo> bb
+23:14:41''962 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''44
+23:14:42''663 <seo_d|^_^|b> glevvvvv 
+23:14:43''083 <francinco> buena
+23:14:43''275 <padel_lobb> no llego
+23:14:43''462 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 01''44
+23:14:44''249 <Kurage> no dejais leer ni media
+23:14:44''429 <Jeronimo> bien glev
+23:14:44''962 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''57
+23:14:45''924 <Dani_1026> buenas, andresf
+23:14:46''475 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''70
+23:14:47''975 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''86
+23:14:48''295 <Jeronimo> oles seoo seooo
+23:14:49''386 <andresf> bonne chance
+23:14:49''482 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>ALE por 0,1 00''03
+23:14:49''677 <Clyde82> joer, mira que la vi pero pensé que era una coña de PadovanO
+23:14:50''111 <seo_d|^_^|b> daniiiiiiiiii 
+23:14:50''483 <Jeronimo> oles dani
+23:14:51''448 <seo_d|^_^|b> ouch ale
+23:14:51''940 <Glevion> pero en serio te piensas que ESTAS se sacan leyendo?
+23:14:52''493 <Saga_Noren> 2,0 La buena: 0,4 MAMACONA2,0 Mandada por: SEBOSIN
+23:14:52''672 <Ale> xDD
+23:14:55''959 <Jeronimo> ay Ale, vamos, con animo, ya estas mas cerquita!
+23:14:56''371 <Dani_1026> Ale no es inca?
+23:14:57''891 <PadovanO> xD
+23:14:59''130 <Glevion> no
+23:15:00''623 <Glevion> es mapuche
+23:15:01''136 <Glevion> xD
+23:15:01''590 <Ale> XDDDD
+23:15:03''096 <Dani_1026> ah
+23:15:04''504 <Saga_Noren> 2,14 Puntuación de equipos
+23:15:05''518 <Saga_Noren> 2,14 1º 0,1 82 0,6LIDERES
+23:15:06''124 <Califa> mapache?
+23:15:06''721 <Saga_Noren> 2,14 2º 0,1 70 4,1KAMIKAZES
+23:15:06''839 <Jeronimo> jajaja
+23:15:08''047 <seo_d|^_^|b> gogogo Kamis
+23:15:10''150 <Jeronimo> Califa presente!
+23:15:10''375 <Kurage> Glevion a lo mejor ayuda enterarse de qué va
+23:15:10''972 <Saga_Noren> 0,1 Pregunta: 0,4 19 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:15:12''396 <Califa> jaja Jeronimo
+23:15:12''788 <Saga_Noren> 6,8 EROS-SEX0,1 ¿QUÉ NOMBRE RECIBE LA PRÁCTICA SEXUAL EN LA QUE LA MUJER, CON LAS MANOS ATADAS, ESPERA A DAR O RECIBIR PLACER?4,0 ( 1 palabra )
+23:15:15''162 <AlaskaYoung> turco
+23:15:15''622 <Aletheia> gonzo
+23:15:15''817 <Califa> cubana
+23:15:16''292 <Glevion> spanking
+23:15:16''372 <Clyde82> turco
+23:15:16''452 <PadovanO> turco
+23:15:16''454 <vornoff> turco
+23:15:16''537 <lablanco> turco
+23:15:16''539 <Ale> turco
+23:15:16''540 <seo_d|^_^|b> turco
+23:15:16''641 <Dani_1026> turco
+23:15:16''643 <Califa> turco
+23:15:16''725 <bobonita> turco
+23:15:16''726 <Fragile> turco
+23:15:16''808 <Kurage> turco
+23:15:16''810 <francinco> turco
+23:15:16''811 <Aletheia> ñturoco
+23:15:16''812 <Glevion> turco
+23:15:16''813 <padel_lobb> bondage
+23:15:16''886 <Jeronimo> gonzo
+23:15:16''967 <Clyde82> gonzo
+23:15:17''054 <PadovanO> gonzo
+23:15:17''055 <cosiquina> turco
+23:15:17''056 <Dani_1026> gonzo
+23:15:17''180 <Califa> gozo
+23:15:17''269 <Glevion> gonzo
+23:15:17''272 <vornoff> gonzo
+23:15:17''354 <Ale> gonzo
+23:15:17''552 <seo_d|^_^|b> gonzo
+23:15:17''637 <francinco> gonzo
+23:15:17''638 <Aletheia> turco
+23:15:17''755 <Kurage> gozo
+23:15:17''837 <Jeronimo> spanking
+23:15:17''941 <lablanco> spanking
+23:15:18''020 <PadovanO> sparking
+23:15:18''168 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:15:18''196 <Clyde82> bondage
+23:15:18''287 <vornoff> bondage
+23:15:18''370 <Califa> bondage
+23:15:18''452 <Jeronimo> bondage
+23:15:18''538 <Kurage> bondage
+23:15:18''902 <Dani_1026> spanking
+23:15:19''089 <Ale> cubana
+23:15:19''436 <Clyde82> spankng
+23:15:19''684 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''20
+23:15:20''028 <Ale> sparking
+23:15:20''723 <Aletheia> olee AlaskaYoung
+23:15:21''200 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''29
+23:15:22''717 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''29
+23:15:23''223 <Jeronimo> estas guarradas pa otros
+23:15:24''232 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''37
+23:15:25''749 <Saga_Noren> 4,1>>>ALE 1,0 a 0,1 01''37
+23:15:27''264 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''37
+23:15:27''908 <Jeronimo> todo lideres, ojo
+23:15:28''151 <seo_d|^_^|b> aleeeeeeeeeeee 
+23:15:28''548 <Clyde82> hedo turkoglu
+23:15:28''726 <Jeronimo> xD
+23:15:28''780 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''47
+23:15:29''530 <bobonita> 4[ale4] ajjajaja
+23:15:30''281 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''48
+23:15:31''331 <Dani_1026> Ale esto se lo sabía de memoria
+23:15:31''798 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''56
+23:15:33''304 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''56
+23:15:34''662 <Jeronimo> Ale asi si, eh!
+23:15:34''807 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''64
+23:15:36''323 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''64
+23:15:37''175 <seo_d|^_^|b> daniiiiiii califaaa bobooooo fragile kurageeeeee
+23:15:37''824 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''65
+23:15:38''498 <Jeronimo> ole seo, dani, califa, bobo, fra, kur!
+23:15:39''330 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''89
+23:15:39''903 <Jeronimo> bien glev!
+23:15:40''048 <seo_d|^_^|b> glevvv 
+23:15:40''844 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>ALETHEIA por 0,1 00''48
+23:15:42''906 <Jeronimo> a remolque si xD
+23:15:43''856 <Saga_Noren> 2,0 Las buenas: 0,4 TURCO, HACER UN TURCO2,0 Mandada por: SHE_DEVIL
+23:15:45''741 <Clyde82> famosh Aletheia!
+23:15:46''558 <francinco> aupa Aletheia
+23:15:46''651 <lablanco> daños limitados
+23:15:47''202 <Jeronimo> pajaron tengo
+23:15:47''326 <Ale> xD primera vez que recibo el mensaje a tiempo
+23:15:58''905 <Saga_Noren> 0,1 Pregunta: 0,4 20 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:15:59''900 <Jeronimo> imagina cuando te dejen por whatsapp
+23:16:00''721 <Saga_Noren> 5,10 FILOSOFÍA0,1 DENTRO DE LA OBRA DE LEIBNIZ, ¿CUÁLES SON LAS CUALIDADES BÁSICAS DE LAS MÓNADAS?4,0 ( 3 palabras )
+23:16:03''820 <lablanco> joer
+23:16:04''737 <Saga_Noren> 0,14 xxxxxxx x xxxxxxxxxx
+23:16:05''876 <AlaskaYoung> apetito y percepcion
+23:16:07''562 <Jeronimo> guapas y maravillosas
+23:16:07''640 <Kurage> qué monada
+23:16:07''793 <Dani_1026> y apetito percepcion
+23:16:07''916 <lablanco> oleeeee
+23:16:08''001 <bobonita> apetito y percepcion
+23:16:08''255 <Aletheia> y apetito percewpciobn
+23:16:08''503 <Glevion> y apetito percepcion
+23:16:08''710 <Califa> y percepcion apetito
+23:16:08''793 <padel_lobb> uf
+23:16:08''885 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:16:09''223 <Glevion> nada
+23:16:09''686 <Aletheia> jdsajkajj
+23:16:10''071 <francinco> buena
+23:16:10''399 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''91
+23:16:10''571 <Kurage> ajá
+23:16:11''736 <Jeronimo> bien pues
+23:16:11''917 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>BOBONITA por 0,1 00''13
+23:16:12''567 <seo_d|^_^|b> daniiiiiiiiiiiiiiii
+23:16:13''036 <Ale> y apetito percepcion
+23:16:13''640 <Glevion> bien Dani
+23:16:13''733 <bobonita> joder
+23:16:14''525 <Jeronimo> crack dani
+23:16:14''786 <Dani_1026> cómo estoy, chiquillo
+23:16:14''868 <Clyde82> plases AlaskaYoung
+23:16:14''934 <Saga_Noren> 2,0 Las buenas: 0,4 APETITO Y PERCEPCION, EL APETITO Y LA PERCEPCION2,0 Mandada por: DRDOG
+23:16:15''160 <seo_d|^_^|b> ouch bobo
+23:16:16''317 <Fragile> :O
+23:16:18''526 <Kurage> ese bloqueo, Dani_1026
+23:16:19''579 <Aletheia> ole AlaskaYoung
+23:16:20''899 <Jeronimo> va bobo, lastima, un pelin mas lento y entras
+23:16:23''792 <Dani_1026> Glevion, lento
+23:16:24''683 <bobonita> jajaja
+23:16:25''094 <Kurage> cachis, bobonita, estaba contigo!
+23:16:26''946 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:16:27''964 <Saga_Noren> 0,1 17 1,0·1,0DANI_10261,0–
+23:16:29''478 <Saga_Noren> 0,1 15 1,0·1,0ALASKAYOUNG1,0–LABLANCO1,0–
+23:16:30''978 <Saga_Noren> 0,1 14 1,0·1,0GLEVION1,0–PADOVANO1,0–
+23:16:32''479 <Saga_Noren> 0,1 11 1,0·1,0CLYDE821,0–
+23:16:33''992 <Saga_Noren> 0,1 10 1,0·1,0JERONIMO1,0–
+23:16:35''492 <Saga_Noren> 0,1 9 1,0·1,0KURAGE1,0–
+23:16:36''992 <Saga_Noren> 0,1 8 1,0·1,0COSIQUINA1,0–FRANCINCO1,0–VORNOFF1,0–
+23:16:38''293 <Kurage> Jeronimo, no me esperes, por dios
+23:16:38''494 <Saga_Noren> 0,1 6 1,0·1,0BOBONITA1,0–CALIFA1,0–PADEL_LOBB1,0–SEO_D|^_^|B1,0–
+23:16:38''591 <Jeronimo> a ver, kamis, que habiamos hablado de cobrar TODOS
+23:16:40''009 <Saga_Noren> 0,1 5 1,0·1,0ALETHEIA1,0–BERKOWITZ1,0–FRAGILE1,0–
+23:16:41''509 <Saga_Noren> 0,1 1 1,0·1,0ALE1,0–
+23:16:42''489 <Jeronimo> no estos dos nada mas
+23:16:44''298 <Dani_1026> arriba, Ale
+23:16:46''059 <Saga_Noren> 0,1 Pregunta: 0,4 21 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:16:47''034 <Dani_1026> solo ha acertado lo sexual
+23:16:47''876 <Saga_Noren> 0,10 LITERATURA0,1 AUTOR DE LA SERIE DE LIBROS "CANCIÓN DE HIELO Y FUEGO"4,0 ( 4 palabras )
+23:16:49''104 <Jeronimo> jaja
+23:16:50''645 <Dani_1026> j rr r
+23:16:51''159 <AlaskaYoung> george r r martin
+23:16:51''243 <Glevion> george r r martin
+23:16:51''623 <Kurage> j r r
+23:16:52''086 <Dani_1026> j r r martin
+23:16:52''232 <Clyde82> j r r tolkien
+23:16:52''796 <Jeronimo> j r r martin
+23:16:52''874 <vornoff> martin george rr
+23:16:52''956 <Fragile> j r r martin
+23:16:53''137 <lablanco> martin geor ger r
+23:16:53''241 <Berkowitz> george rr martin
+23:16:53''323 <cosiquina> george r r martin
+23:16:53''581 <bobonita> j rr martin
+23:16:53''721 <Ale> george r r martin
+23:16:54''171 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:16:54''368 <Aletheia> george rr martin
+23:16:54''465 <Clyde82> g r r martin
+23:16:54''696 <Kurage> george r r martin
+23:16:55''172 <Jeronimo> george r r martin
+23:16:55''632 <Dani_1026> eso
+23:16:55''680 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''08
+23:16:55''927 <lablanco> rarrgh
+23:16:56''362 <Aletheia> olee AlaskaYoung
+23:16:57''190 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>COSIQUINA por 0,1 00''17
+23:16:57''912 <seo_d|^_^|b> glevvvvvvv 
+23:16:58''043 <Fragile> mierda
+23:16:59''412 <Dani_1026> bien, Glevion!
+23:17:00''071 <Aletheia> aupa cosiquina
+23:17:00''204 <Saga_Noren> 2,0 Las buenas: 0,4 GEORGE R R MARTIN, GEORGE RAYMOND RICHARD MARTIN2,0 Mandada por: CODENAR
+23:17:00''742 <Clyde82> se me ha dio la pinza
+23:17:01''416 <seo_d|^_^|b> he puesto rr
+23:17:03''320 <seo_d|^_^|b> añsdlfadsfldhasñldasfhñdfashdñfashdñfashdfas
+23:17:04''580 <Kurage> a ver, que me mato y vuelvo en un rato
+23:17:05''152 <Jeronimo> vaya mezcla hicieron algunos
+23:17:07''069 <Kurage> en fiiiiiiiiiin
+23:17:07''755 <Dani_1026> siempre los mezclo
+23:17:08''895 <Jeronimo> bien glev, bien
+23:17:12''217 <Saga_Noren> 2,14 Puntuación de equipos
+23:17:13''233 <Saga_Noren> 2,14 1º 0,1 91 0,6LIDERES
+23:17:14''447 <Saga_Noren> 2,14 2º 0,1 80 4,1KAMIKAZES
+23:17:15''801 <PadovanO> me vino la musquita y ya...
+23:17:16''244 <lablanco> segundo fallo de dedos
+23:17:16''903 <seo_d|^_^|b> vamos kamissss ya
+23:17:18''681 <Saga_Noren> 0,1 Pregunta: 0,4 22 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:17:19''566 <Kurage> y lo peor es que
+23:17:20''498 <Saga_Noren> 6,15 CIENCIA0,1 (MATEMÁTICAS) ¿QUÉ CLASE DE VARIABLE REPRESENTA LA LETRA "Y" EN UNA FUNCIÓN DEL TIPO Y=F(X)?4,0 ( 1 palabra )
+23:17:24''159 <lablanco> dependiente
+23:17:24''589 <PadovanO> dependiente
+23:17:24''672 <padel_lobb> hiperbole
+23:17:24''833 <Glevion> dependiente
+23:17:25''296 <AlaskaYoung> dependiente
+23:17:25''572 <Jeronimo> dependiente
+23:17:25''663 <Aletheia> dependiente
+23:17:25''746 <Dani_1026> dependiente
+23:17:25''748 <Kurage> dependiente
+23:17:25''749 <vornoff> dependiente
+23:17:25''830 <Califa> dependientes
+23:17:25''831 <Fragile> dependiente
+23:17:25''965 <Clyde82> dependiente
+23:17:26''049 <PadovanO> independiente
+23:17:26''051 <cosiquina> dependiente
+23:17:26''052 <bobonita> dependiente
+23:17:26''053 <francinco> dependientre
+23:17:26''055 <Berkowitz> dependiente
+23:17:26''315 <Dani_1026> lineal
+23:17:26''548 <padel_lobb> depèndiente
+23:17:26''631 <vornoff> hipergbole
+23:17:26''776 <Aletheia> hdiperbole
+23:17:26''883 <Ale> dependiente
+23:17:27''161 <Saga_Noren> 0,6>>>LABLANCO2,0 scratchea
+23:17:27''273 <PadovanO> hiperbole
+23:17:27''605 <Dani_1026> hiperbole
+23:17:28''055 <cosiquina> lineal
+23:17:28''662 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 00''43
+23:17:28''894 <Aletheia> ole lablanco
+23:17:29''059 <francinco> mierda
+23:17:30''162 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''67
+23:17:31''677 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 01''13
+23:17:32''559 <seo_d|^_^|b> glevvvvv 
+23:17:33''190 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''41
+23:17:34''693 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''50
+23:17:35''478 <seo_d|^_^|b> jerooooo 
+23:17:35''723 <Jeronimo> como en el mercadona
+23:17:36''209 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''58
+23:17:37''726 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''58
+23:17:38''419 <Kurage> xD
+23:17:39''239 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''59
+23:17:39''948 <seo_d|^_^|b> daniiiii kurageeee 
+23:17:40''608 <Jeronimo> Glevion, Dani_1026, Kurage oles ahi
+23:17:40''740 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''67
+23:17:42''241 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''67
+23:17:43''335 <Jeronimo> Califa olé
+23:17:43''757 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 01''80
+23:17:44''602 <seo_d|^_^|b> califaaaa fragileeeee
+23:17:44''704 <Clyde82> esta la sabe PadovanO de su época de hot teacher
+23:17:45''274 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''89
+23:17:46''217 <Jeronimo> bien fra, vamos!
+23:17:46''787 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''89
+23:17:48''303 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''89
+23:17:49''482 <Jeronimo> O_o
+23:17:49''805 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>PADEL_LOBB por 0,1 00''39
+23:17:50''402 <seo_d|^_^|b> boboooo berkoooooo
+23:17:52''837 <Saga_Noren> 2,0 La buena: 0,4 DEPENDIENTE2,0 Mandada por: MACHAKAO
+23:17:53''027 <Jeronimo> bobonita, Berkowitz bien esa doble b
+23:17:53''313 <Fragile> bien berko
+23:17:53''562 <Aletheia> aupa padel_lobb
+23:17:53''855 <Glevion> hot for teacher
+23:17:55''136 <Kurage> bien esos dos conjuntados del final
+23:17:57''320 <PadovanO> ya te digo xD y ha llovido
+23:18:00''537 <seo_d|^_^|b> vamos kamis remontando
+23:18:00''921 <lablanco> aqui nos han dado un poquito, hay que resistir
+23:18:01''498 <PadovanO> colgue la tiza
+23:18:06''509 <Jeronimo> pero nada sexual, lab
+23:18:07''885 <Saga_Noren> 0,1 Pregunta: 0,4 23 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:18:09''486 <Kurage> XD
+23:18:09''700 <Saga_Noren> 1,8 COTILLEO-TV0,1 SERIES - SEXO EN NUEVA YORK (1998-2004): NOMBRE DE LOS CUATRO PERSONAJES PROTAGONISTAS.4,0 ( 5 palabras )
+23:18:12''890 <Glevion> puf
+23:18:13''202 <Jeronimo> si, ahora voy
+23:18:13''283 <Kurage> paso
+23:18:13''714 <Saga_Noren> 0,14 xxxxxx xxxxxxxx xxxxxxx x xxxxxxxxx
+23:18:14''452 <padel_lobb> amos anda
+23:18:16''730 <Saga_Noren> 0,14 xxxxIx xxxxxxxx xIxxxxx x xxxxxxxxx
+23:18:17''326 <padel_lobb> amanda
+23:18:17''953 <Kurage> no he visto ni un capítulo de eso
+23:18:19''155 <Glevion> venga ace de pik y ya está
+23:18:20''745 <Saga_Noren> 0,14 xAxxIx xAxAxxxA xIxAxxA x xxAxxxxxx
+23:18:21''484 <Glevion> dila ya
+23:18:21''564 <Jeronimo> apuuuuuuuuuf
+23:18:22''670 <Berkowitz> carrie miranda charlotte y samantha
+23:18:25''301 <Kurage> sí, tiene toda la pinta ZXD
+23:18:25''435 <Glevion> y carrie miranda charlotte samantha
+23:18:25''558 <Fragile> carrie samantha y charlotte miranda
+23:18:25''676 <Saga_Noren> 4,1>>>BERKOWITZ4,0 acea
+23:18:25''720 <Dani_1026> y charlotte samantha carrie miranda
+23:18:25''856 <Clyde82> y carrie samantha charlotte miranda
+23:18:26''148 <cosiquina> carrie samantha y charlotte miranda
+23:18:26''230 <lablanco> carrie y miranda samantha charlotte
+23:18:26''521 <Jeronimo> carrie miranda charlotte y samantha
+23:18:26''598 <Glevion> buena
+23:18:26''827 <AlaskaYoung> carrie miranda charlotte y samantha
+23:18:26''977 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>GLEVION por 0,1 00''77
+23:18:28''044 <Califa> buena Berkowitz
+23:18:28''129 <francinco> buena
+23:18:28''226 <Kurage> o de berkooooooooooooooooow
+23:18:28''513 <bobonita> oleeee
+23:18:29''700 <Jeronimo> pero Berkowitz de mi vida!
+23:18:29''982 <Dani_1026> buena, Berkowitz
+23:18:29''992 <Saga_Noren> 2,0 La buena: 0,4 CARRIE SAMANTHA MIRANDA Y CHARLOTTE2,0 Mandada por: MIRINDADELIMON
+23:18:30''174 <seo_d|^_^|b> berkooooo granDIOSo
+23:18:31''276 <Kurage> grande ahí!!!
+23:18:31''361 <lablanco> tenia 3
+23:18:35''368 <Dani_1026> me has quitado el palo, Glevion
+23:18:36''271 <Jeronimo> buen espiritu, glev
+23:18:37''531 <Clyde82> me faltaban charlotte miranda y samantha
+23:18:38''224 <Fragile> bien berk!
+23:18:38''730 <seo_d|^_^|b> remontandooo vamos!
+23:18:39''747 <Clyde82> casi nada
+23:18:41''384 <Berkowitz> g!
+23:18:41''545 <PadovanO> yo tenía la "y"
+23:18:42''006 <Saga_Noren> 2,14 Puntuación de equipos
+23:18:43''006 <Saga_Noren> 2,14 1º 0,1 98 0,6LIDERES
+23:18:44''211 <Saga_Noren> 2,14 2º 0,1 89 4,1KAMIKAZES
+23:18:47''024 <Jeronimo> Clyde82 a mi esas y 2 mas
+23:18:47''062 <Jeronimo> casi casi
+23:18:48''456 <Saga_Noren> 0,1 Pregunta: 0,4 24 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:18:50''267 <Saga_Noren> 6,11 PERSONAJES0,1 NOMBRE DEL PADRE DE LOPE DE VEGA4,0 ( 4 palabras )
+23:18:50''680 <Aletheia> juas PadovanO como yo
+23:18:54''285 <Saga_Noren> 0,14 xxxxx xx xxxx xxxxxx
+23:18:55''134 <Kurage> joer
+23:18:55''879 <Jeronimo> de vega no
+23:18:57''285 <Saga_Noren> 0,14 xxxxx xx xxxA xAxxxx
+23:18:57''332 <AlaskaYoung> felix de vega carpio
+23:18:58''299 <Jeronimo> o si
+23:18:58''902 <lablanco> de vega carpio felix
+23:18:59''089 <Glevion> de vega carpio felix
+23:18:59''464 <PadovanO> de vega carpio felix
+23:18:59''566 <Aletheia> de vega felix carpio
+23:19:00''220 <francinco> de vega felix aarpio
+23:19:00''319 <Dani_1026> felix de vega carpio
+23:19:00''344 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:19:00''511 <Jeronimo> felix de vega caripo
+23:19:00''982 <Kurage> de vega carpio gelix
+23:19:01''853 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''56
+23:19:01''933 <Aletheia> olee
+23:19:02''075 <Kurage> mierda
+23:19:03''359 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''75
+23:19:04''877 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>PADOVANO por 0,1 00''14
+23:19:04''972 <lablanco> de tal padre tal hijo
+23:19:05''335 <Jeronimo> calipo, si...
+23:19:06''310 <Clyde82> plases los dos ahí
+23:19:06''790 <Kurage> pues la sabía más de lo que creía
+23:19:07''885 <Saga_Noren> 2,0 La buena: 0,4 FELIX DE VEGA CARPIO2,0 Mandada por: CHISPY
+23:19:08''624 <Aletheia> aupa PadovanO
+23:19:09''304 <Fragile> cotilleo tv
+23:19:09''399 <Jeronimo> bien glev, defendiendo
+23:19:09''751 <Dani_1026> por qué no tenía el "de Vega"? qué tonto
+23:19:10''829 <Dani_1026> bien, Glevion!
+23:19:13''267 <Kurage> no me centré :(
+23:19:13''982 <Glevion> porque no era tan evidente
+23:19:16''950 <Jeronimo> yo lo puse en el general, pero luego no xD
+23:19:17''806 <Glevion> yo solo tenía el "de"
+23:19:22''904 <Saga_Noren> 0,1 Pregunta: 0,4 25 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:19:24''699 <Saga_Noren> 8,3 HISTORIA0,1 ¿QUIÉNES SUCEDIERON A DECIO COMO EMPERADORES ROMANOS (FUERON COEMPERADORES)?4,0 ( 4 palabras )
+23:19:28''712 <Saga_Noren> 0,14 xxxxxxxxxx xxxx x xxxxxxxxxx
+23:19:31''323 <lablanco> caracalla y el otro
+23:19:31''733 <Saga_Noren> 0,14 xxxxxxIxxx xxxx x xxxxIxIxxx
+23:19:32''090 <Berkowitz> samantha carrie...
+23:19:32''170 <Jeronimo> zzzzzzz
+23:19:35''156 <Jeronimo> jajaja
+23:19:35''733 <Saga_Noren> 0,14 xxxxxxIAxx xAxx x xxxxIxIAxx
+23:19:35''921 <Kurage> pos no
+23:19:39''750 <Saga_Noren> 0,14 xxExxxIAxx xAxx x xxxxIxIAxx
+23:19:43''577 <Jeronimo> apuf
+23:19:43''757 <Saga_Noren> 0,14 xxExOxIAxO xAxO x xOxxIxIAxO
+23:19:44''492 <Dani_1026> y cayo justiniano aureliano
+23:19:46''615 <Glevion> y gregoriano cayo aureliano
+23:19:47''768 <Saga_Noren> 0,14 xxExOxIAxO xAxO x HOxxIxIAxO
+23:19:48''705 <Dani_1026> cayo y gregoriano aureliano
+23:19:50''309 <lablanco> y gregoriano homiciano cayo
+23:19:51''683 <Aletheia> y cayo gregoriano homiciano
+23:19:51''766 <Dani_1026> gregoriano y cayo homiciano
+23:19:51''773 <Saga_Noren> 0,14 xRExOxIAxO xAxO x HOxxIxIAxO
+23:19:51''873 <seo_d|^_^|b> pretoriano cayoy homiciano
+23:19:52''144 <Jeronimo> gregoriano y cayo homiciano
+23:19:52''535 <AlaskaYoung> gregoriano cayo y hosticiano
+23:19:52''875 <Glevion> y gregoriano cayo horniciano
+23:19:53''370 <PadovanO> y gregoriano cayo homiciano
+23:19:54''005 <Glevion> y gregoriano cayo hosticiano
+23:19:54''533 <Califa> gregoriano cayo y horniciano
+23:19:55''050 <Clyde82> y cayo gregoriano horniciano
+23:19:55''462 <Jeronimo> cayo gregoriano y hosticiano
+23:19:55''553 <seo_d|^_^|b> pretoriano cayoy hospiciano
+23:19:55''555 <Dani_1026> gregoriano cayo y hosticiano
+23:19:55''636 <cosiquina> y cayo gregoriano hosticianio
+23:19:55''772 <Ale> y gregoriano omiciano cayo
+23:19:55''800 <Saga_Noren> 0,14 xRExOxIAxO GAxO x HOxxIxIAxO
+23:19:55''953 <padel_lobb> y cayo gregoriano hopliciano
+23:19:56''632 <Kurage> cayo gregoriano y horniciano
+23:19:57''039 <AlaskaYoung> gregoriano cayo y horniciacno
+23:19:57''622 <lablanco> y gregoriano homiciano gayo
+23:19:58''871 <Glevion> y gregoriano gayo horniciano
+23:19:59''429 <lablanco> y gregoriano homiciano galo
+23:19:59''552 <cosiquina> y cayo gregoriano hospiciano
+23:19:59''814 <Saga_Noren> 0,14 xRExONIANO GAxO x HOxxIxIANO
+23:20:00''437 <Aletheia> gregoriano cayo y horniciano
+23:20:00''523 <Dani_1026> gregoriano galo y horniciano
+23:20:00''966 <bobonita> gregoriano y gayo hospiciano
+23:20:01''311 <Jeronimo> gregoriano y galo hospiciano
+23:20:01''728 <Glevion> y gregoriano galo horniciano
+23:20:01''863 <seo_d|^_^|b> pretoriano gayo y hospiciano
+23:20:02''044 <vornoff> gregoriano gayo y horniciano
+23:20:02''953 <francinco> gregoriano gayho y homicianbo
+23:20:03''180 <PadovanO> gregoriano gayo y hospicianop
+23:20:03''350 <lablanco> y gregoriano horniciano galo
+23:20:03''477 <Kurage> galo y horniciano gregoniano
+23:20:03''566 <Clyde82> gayo y gregoriano hospiciano
+23:20:03''831 <Saga_Noren> 0,14 xRExONIANO GAxO Y HOxxIxIANO
+23:20:03''884 <Fragile> galo pretoriano y hospiciano
+23:20:05''237 <Ale> gregoriano y homiciano gayo
+23:20:05''970 <Glevion> y gregoriano galo hospitiano
+23:20:06''144 <AlaskaYoung> gayo y hormiciano cremoniano
+23:20:06''499 <Aletheia> gregoriano galo y horniciano
+23:20:07''158 <Glevion> y gregoriano galo hospidiano
+23:20:07''847 <Saga_Noren> 0,14 TRExONIANO GAxO Y HOxTIxIANO
+23:20:08''030 <Califa> gregoniano gayo y horniciano
+23:20:08''189 <bobonita> gregoriano y galo hospiciano
+23:20:08''883 <Jeronimo> gregoriano galo y hormiciano
+23:20:09''632 <AlaskaYoung> gayo y hormiciano tremoniano
+23:20:10''165 <Kurage> galo y gregoniano y hostiniano
+23:20:10''276 <Dani_1026> gayo y tremoniano hostiniano
+23:20:10''732 <Ale> galo peetoriano y hospiciano
+23:20:11''496 <Clyde82> gayo y gregoriano hohostiniano
+23:20:11''867 <Saga_Noren> 0,14 TRExONIANO GALO Y HOxTILIANO
+23:20:12''346 <Jeronimo> joder
+23:20:12''821 <bobonita> gregoriano y galo hosticiano
+23:20:13''658 <Dani_1026> hostiniano gayo y tremoniano
+23:20:13''739 <PadovanO> trevoniano gayo y hostiliano
+23:20:14''683 <Glevion> trevoniano galo y hostiliano
+23:20:14''822 <cosiquina> y gayo gregoriano hontiliano
+23:20:15''122 <francinco> gregoniano gayo y hostiliano
+23:20:15''198 <Aletheia> tregoniano galo y hostiliano
+23:20:15''319 <Clyde82> gayo y gregoriano hohostiliano
+23:20:15''498 <lablanco> hostiniano galo y treconiano
+23:20:15''612 <vornoff> treboniano gayo y hontiliano
+23:20:15''696 <Berkowitz> tremoniano galo y hostiliano
+23:20:15''868 <Saga_Noren> 0,14 TRExONIANO GALO Y HOSTILIANO
+23:20:15''874 <Dani_1026> hostiliano galo y tremoniano
+23:20:16''109 <Fragile> tremoniano galo y hostilianoç
+23:20:16''453 <PadovanO> treboniano gayo y hostiliano
+23:20:16''568 <AlaskaYoung> gayo y hortiliano tremoniano
+23:20:17''181 <Jeronimo> treloniano galo y hostiliano
+23:20:17''878 <Califa> trevoniano gayo y hostiliano
+23:20:18''343 <cosiquina> y gayo gregoriano hostiliano
+23:20:18''493 <bobonita> tregoriano y galo hosticiano
+23:20:18''580 <Glevion> galo y hostiliano trevoniano
+23:20:18''798 <seo_d|^_^|b> treconiano galo y hostiliano
+23:20:18''971 <Dani_1026> hostiliano galo y treponiano
+23:20:19''120 <vornoff> y hostiliano tremoniano
+23:20:19''490 <Ale> tremoniano galo y ostiliano
+23:20:19''576 <PadovanO> treboniano galo y hostiliano
+23:20:19''955 <Clyde82> galo y hostiliano trevonianoç
+23:20:20''047 <padel_lobb> gregoriano galo y hostiliano
+23:20:20''136 <Kurage> galo y hostiliano tremoniano
+23:20:20''626 <Glevion> galo y hostiliano tremoliano
+23:20:20''711 <francinco> tremoniano galo y hostiliano
+23:20:20''713 <AlaskaYoung> gayo y hostiliano tremoniano
+23:20:21''701 <Dani_1026> hostiliano galo y treconiano
+23:20:21''786 <lablanco> hostiniano galo y trevoniano
+23:20:22''572 <Saga_Noren> 0,6>>>PADOVANO4,0 acea
+23:20:22''620 <Fragile> treponiano galo y hostilianoç
+23:20:22''882 <Jeronimo> galo y hostiliano trertoliano
+23:20:23''137 <AlaskaYoung> gayo y hostiliano treponiano
+23:20:23''276 <cosiquina> y galo gregoriano hostiliano
+23:20:24''515 <francinco> buena
+23:20:24''654 <PadovanO> juas
+23:20:24''737 <lablanco> oleeee
+23:20:24''988 <bobonita> jajajajja
+23:20:25''408 <Saga_Noren> 2,0 Las buenas: 0,4 TREBONIANO GALO Y HOSTILIANO, TREBONIANO GALLO Y HOSTILIANO2,0 Mandada por: SUBMARIN
+23:20:26''469 <Jeronimo> buen bingo
+23:20:26''604 <padel_lobb> galo y hostiliano tr
+23:20:27''967 <Aletheia> oleee PadovanO!!!!!!
+23:20:28''890 <lablanco> que mala leche de pregunta
+23:20:31''304 <lablanco> treboniano con b
+23:20:31''391 <seo_d|^_^|b> madre mía qué horror
+23:20:31''852 <bobonita> jajajajajajja
+23:20:32''863 <Califa> tres boniatos!
+23:20:33''771 <Clyde82> si ya quedaba sólo una letra, haber esperado
+23:20:34''324 <Dani_1026> esos con quién empataron
+23:20:35''036 <Kurage> cawen todos los emperadores romanos juntos
+23:20:35''931 <Jeronimo> de pelicula..
+23:20:36''348 <Kurage> por dios
+23:20:37''424 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:20:38''428 <Saga_Noren> 0,1 18 1,0·1,0ALASKAYOUNG1,0–DANI_10261,0–
+23:20:39''860 <PadovanO> yo poniendo trevoniano por trevijano
+23:20:39''932 <Saga_Noren> 0,1 17 1,0·1,0GLEVION1,0–LABLANCO1,0–
+23:20:41''443 <Saga_Noren> 0,1 16 1,0·1,0PADOVANO1,0–
+23:20:42''959 <Saga_Noren> 0,1 12 1,0·1,0CLYDE821,0–
+23:20:44''460 <Saga_Noren> 0,1 11 1,0·1,0JERONIMO1,0–
+23:20:45''287 <seo_d|^_^|b> vamos daniii glevvvvvv
+23:20:45''968 <Jeronimo> jaja
+23:20:45''975 <Saga_Noren> 0,1 10 1,0·1,0KURAGE1,0–
+23:20:46''994 <lablanco> y hostiliano ademas
+23:20:47''479 <Saga_Noren> 0,1 9 1,0·1,0COSIQUINA1,0–VORNOFF1,0–
+23:20:48''983 <Saga_Noren> 0,1 8 1,0·1,0FRANCINCO1,0–
+23:20:49''286 <seo_d|^_^|b> kurage a por jero
+23:20:49''875 <Jeronimo> vamos kamis!
+23:20:50''503 <Saga_Noren> 0,1 7 1,0·1,0BERKOWITZ1,0–BOBONITA1,0–CALIFA1,0–
+23:20:52''008 <Saga_Noren> 0,1 6 1,0·1,0ALETHEIA1,0–FRAGILE1,0–PADEL_LOBB1,0–SEO_D|^_^|B1,0–
+23:20:53''527 <Saga_Noren> 0,1 1 1,0·1,0ALE1,0–
+23:20:55''118 <Jeronimo> le estoy poniendo kurage, que conste
+23:20:55''575 <seo_d|^_^|b> vamos ale, berko bobo califaa
+23:20:58''065 <Saga_Noren> 0,1 Pregunta: 0,4 26 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:20:59''733 <Kurage> si está poniéndome la zanahoria colgando delante
+23:20:59''873 <Saga_Noren> 1,11 DEPORTE0,1 FÚTBOL - ¿CÓMO SE LLAMA EL ESTADIO NACIONAL DE GALES?4,0 ( 1 palabra )
+23:21:02''952 <Califa> cardiff
+23:21:03''682 <Kurage> cardiff
+23:21:03''792 <lablanco> millennium
+23:21:04''084 <Jeronimo> car
+23:21:04''257 <Glevion> cardiff
+23:21:04''339 <Dani_1026> millenium
+23:21:04''477 <Clyde82> cardiff
+23:21:04''599 <AlaskaYoung> cardiff
+23:21:04''725 <francinco> cardiff
+23:21:04''900 <Aletheia> cardiff
+23:21:04''991 <cosiquina> cardifgf
+23:21:04''993 <seo_d|^_^|b> cardiff
+23:21:05''319 <Glevion> millennium
+23:21:05''479 <vornoff> millenium,
+23:21:05''565 <PadovanO> millenium
+23:21:05''645 <Califa> milleniium
+23:21:05''816 <Fragile> milleniuj m
+23:21:05''968 <Jeronimo> milleninum
+23:21:06''058 <Clyde82> milleniumm
+23:21:06''139 <Kurage> milleniumkm
+23:21:06''220 <Aletheia> millenium
+23:21:06''299 <Glevion> millenium
+23:21:06''378 <Berkowitz> millennium
+23:21:06''549 <Dani_1026> millennium
+23:21:06''635 <cosiquina> millenium
+23:21:06''766 <seo_d|^_^|b> millenimm
+23:21:06''791 <Saga_Noren> 0,6>>>LABLANCO2,0 scratchea
+23:21:07''329 <Ale> cardiff
+23:21:07''536 <AlaskaYoung> millennium
+23:21:07''839 <Ale> millenium
+23:21:08''295 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''52
+23:21:08''391 <Aletheia> ole lablanco
+23:21:08''526 <Jeronimo> plases
+23:21:08''732 <padel_lobb> millemniu
+23:21:09''133 <francinco> buena
+23:21:09''338 <AlaskaYoung> millennium
+23:21:09''579 <Clyde82> ole lablanco
+23:21:09''815 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>BERKOWITZ por 0,1 00''59
+23:21:10''162 <Kurage> mmucho que doblar
+23:21:10''575 <Jeronimo> bien glev
+23:21:10''846 <seo_d|^_^|b> glevvvvv
+23:21:10''923 <PadovanO> con dos enes? lol
+23:21:11''472 <Califa> sorry
+23:21:11''931 <Dani_1026> anda que yo
+23:21:12''209 <Jeronimo> ay berko
+23:21:12''824 <Saga_Noren> 2,0 La buena: 0,4 MILLENNIUM2,0 Mandada por: VERIN
+23:21:14''906 <Dani_1026> buena, Glevion
+23:21:16''258 <Dani_1026> vamos, Berkowitz
+23:21:16''405 <Jeronimo> esperaba a dani en etas
+23:21:16''692 <Kurage> lástima, berk
+23:21:18''048 <Jeronimo> esta
+23:21:20''930 <Dani_1026> la he puesto con una N jeje
+23:21:21''742 <Kurage> bien, glev... este
+23:21:24''837 <Saga_Noren> 2,14 Puntuación de equipos
+23:21:25''852 <Saga_Noren> 2,14 1º 0,1 102 0,6LIDERES
+23:21:27''061 <Saga_Noren> 2,14 2º 0,1 91 4,1KAMIKAZES
+23:21:28''266 <Jeronimo> los hombres que no amaban a las mujeres
+23:21:29''833 <Dani_1026> ahí ganó el Madrid la de 2017, lablanco?
+23:21:31''290 <Saga_Noren> 0,1 Pregunta: 0,4 27 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:21:31''549 <lablanco> si
+23:21:33''113 <Saga_Noren> 1,10 POLÍTICA0,1 SUCESOR DE ARIEL SHARON COMO PRIMER MINISTRO DE ISRAEL EN 2006.4,0 ( 2 palabras )
+23:21:36''102 <Dani_1026> benjamin peres
+23:21:36''264 <Califa> simon peres
+23:21:37''128 <Saga_Noren> 0,14 xxxx xxxxxx
+23:21:37''153 <lablanco> benjamin netanyahu
+23:21:37''485 <Dani_1026> simon peres
+23:21:37''578 <vornoff> benjamin netanyahu
+23:21:37''662 <Glevion> benjamin peres
+23:21:37''875 <AlaskaYoung> simon peres
+23:21:38''039 <Clyde82> benjaminp eres
+23:21:38''344 <Jeronimo> benjamin netanyah
+23:21:38''965 <cosiquina> benjamin netanyahu
+23:21:39''284 <padel_lobb> simon peres
+23:21:39''432 <lablanco> ehud barak
+23:21:39''519 <AlaskaYoung> isac rabin
+23:21:40''136 <Saga_Noren> 0,14 xxUx xxxxxx
+23:21:40''924 <AlaskaYoung> ehud barak
+23:21:41''004 <Dani_1026> isac rabin
+23:21:41''572 <Aletheia> ehud barack
+23:21:41''673 <Jeronimo> ehud barak
+23:21:41''760 <PadovanO> ehud barakk
+23:21:42''122 <bobonita> ehud barak
+23:21:42''205 <AlaskaYoung> ehud barak
+23:21:42''284 <Dani_1026> ehud barak
+23:21:42''573 <vornoff> ehud barakl
+23:21:42''860 <Glevion> ehud barakk
+23:21:43''296 <Ale> eud barakk
+23:21:43''389 <cosiquina> ehud barak
+23:21:43''469 <Califa> ehud barakk
+23:21:43''471 <Dani_1026> ehud barack
+23:21:43''549 <Clyde82> ehud barack
+23:21:43''551 <Aletheia> ehud barakko
+23:21:43''630 <AlaskaYoung> ehud baraak
+23:21:43''909 <PadovanO> ehud barack
+23:21:44''137 <Saga_Noren> 0,14 ExUx xxxExx
+23:21:44''337 <Jeronimo> ehud barakk
+23:21:44''428 <Glevion> ehud barack
+23:21:44''431 <seo_d|^_^|b> eduk barack
+23:21:44''458 <Dani_1026> ehud barakk
+23:21:44''509 <padel_lobb> ehud barck
+23:21:44''926 <francinco> eduh barack
+23:21:45''656 <Ale> ehud barackk
+23:21:45''862 <Glevion> ehud bareck
+23:21:46''567 <cosiquina> ehud bareck
+23:21:46''652 <vornoff> ehud olmert
+23:21:46''887 <Kurage> ehud
+23:21:46''972 <Glevion> ehud barekk
+23:21:46''974 <lablanco> ehud olmert
+23:21:47''052 <PadovanO> ehud bareck
+23:21:47''132 <Aletheia> eduk barack
+23:21:47''134 <Dani_1026> ehud bareck
+23:21:47''228 <Kurage> h
+23:21:47''313 <AlaskaYoung> ehud bareck
+23:21:47''411 <Jeronimo> ehud bareck
+23:21:47''412 <Clyde82> ehud barek
+23:21:47''567 <seo_d|^_^|b> eduk bareck
+23:21:47''970 <Glevion> ehud olmert
+23:21:48''136 <Dani_1026> ehud olmert
+23:21:48''625 <Califa> ehud bareck
+23:21:48''835 <Jeronimo> ehud olmert
+23:21:48''917 <AlaskaYoung> ehud olmert
+23:21:49''034 <Ale> ehud baereck
+23:21:49''126 <Aletheia> ehud olmert
+23:21:49''230 <PadovanO> ehud olmert
+23:21:49''664 <Saga_Noren> 0,6>>>VORNOFF2,0 scratchea
+23:21:49''735 <francinco> eduh barake
+23:21:49''824 <padel_lobb> ehud olmeryt
+23:21:49''910 <bobonita> ehud olmert
+23:21:50''514 <Berkowitz> olmert ehud
+23:21:50''700 <Jeronimo> ehud olmerk
+23:21:50''890 <Ale> ehud olmert
+23:21:51''092 <Fragile> ehud olmerte
+23:21:51''169 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''32
+23:21:51''542 <francinco> buena
+23:21:51''621 <Aletheia> ole vornoff
+23:21:51''910 <Jeronimo> plases
+23:21:51''988 <Clyde82> ehud olmert
+23:21:52''688 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''31
+23:21:53''078 <PadovanO> ese si cierto
+23:21:53''632 <Aletheia> ole lablanco
+23:21:54''193 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 01''48
+23:21:55''174 <Jeronimo> bien glev, bien ahi
+23:21:55''697 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>JERONIMO por 0,1 00''19
+23:21:56''270 <seo_d|^_^|b> glevvvvv daniiiiiiiiii 
+23:21:56''357 <Clyde82> buena lablanco y vornoff
+23:21:56''359 <Jeronimo> oles dani
+23:21:57''896 <seo_d|^_^|b> uoch Jero
+23:21:57''991 <Dani_1026> vamos, Jeronimo
+23:21:58''625 <Jeronimo> ooooooouch
+23:21:58''714 <Saga_Noren> 2,0 La buena: 0,4 EHUD OLMERT2,0 Mandada por: JOS85E
+23:22:01''752 <Kurage> va, Jeronimo, no me espeeeeeeere
+23:22:02''416 <Kurage> s
+23:22:02''815 <Jeronimo> con lo bien que empece la partida
+23:22:09''445 <Jeronimo> alguien me echo mal de ojo
+23:22:11''495 <Kurage> juas
+23:22:12''827 <Kurage> eso a mí
+23:22:13''755 <Saga_Noren> 0,1 Pregunta: 0,4 28 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:22:15''182 <Dani_1026> Glevion
+23:22:15''562 <Saga_Noren> 2,15 MEDICINA-SALUD0,1 CIRUGÍA PLÁSTICA DEL PREPUCIO4,0 ( 1 palabra )
+23:22:17''973 <AlaskaYoung> balanoplastia
+23:22:18''168 <Glevion> balanoplastia
+23:22:18''265 <Clyde82> galano
+23:22:18''350 <seo_d|^_^|b> balanitis
+23:22:18''579 <Dani_1026> circuncision
+23:22:18''793 <lablanco> balanoplastia
+23:22:19''245 <Kurage> balanoplastia
+23:22:19''366 <Aletheia> peneplatia
+23:22:19''448 <padel_lobb> balanoplastia
+23:22:19''528 <Jeronimo> circuncision
+23:22:19''573 <Saga_Noren> 0,14 xxxxxxxxxxxxx
+23:22:19''666 <Clyde82> balanoplastia
+23:22:19''752 <Dani_1026> balanoplastia
+23:22:20''192 <cosiquina> balanoplastia
+23:22:20''282 <francinco> balanoplastia
+23:22:20''377 <Califa> balanoplastia
+23:22:20''784 <Aletheia> faloplastia
+23:22:20''872 <bobonita> balanoplastia
+23:22:21''115 <Jeronimo> balanoplastia
+23:22:21''534 <seo_d|^_^|b> balanoplastia
+23:22:22''191 <Dani_1026> faloplastia
+23:22:22''440 <Ale> balanpolastia
+23:22:22''593 <Saga_Noren> 0,14 xxxxIxxxxxxIx
+23:22:22''635 <Kurage> faloplastia
+23:22:22''758 <Glevion> prepucioplastia
+23:22:22''865 <Califa> faloplastia
+23:22:22''949 <Aletheia> balanoplastia
+23:22:23''585 <PadovanO> faloplastia
+23:22:24''077 <Jeronimo> falanoplatia
+23:22:24''577 <Dani_1026> prepucioplastia
+23:22:25''045 <AlaskaYoung> postiaplastia
+23:22:25''390 <Ale> flatopastia
+23:22:25''478 <vornoff> falanoplastia
+23:22:26''383 <Glevion> postiaplastia
+23:22:26''610 <Saga_Noren> 0,14 xOxxIOxxxxxIx
+23:22:26''732 <Jeronimo> postiaplastia
+23:22:27''009 <lablanco> prepuciplastia
+23:22:27''094 <Dani_1026> psotiaplastia
+23:22:27''178 <PadovanO> falanoplastia
+23:22:27''584 <Kurage> postiaplastia
+23:22:28''350 <Ale> falanoplastia
+23:22:28''438 <Glevion> postioplastia
+23:22:28''440 <AlaskaYoung> postioplastia
+23:22:28''521 <Dani_1026> postioplastia
+23:22:28''663 <Jeronimo> falioplastia
+23:22:28''794 <Califa> postioplastia
+23:22:29''106 <Kurage> postioplastia
+23:22:29''511 <Dani_1026> postio
+23:22:29''817 <lablanco> postioplastia
+23:22:29''904 <seo_d|^_^|b> postioplastia
+23:22:30''246 <Aletheia> postioplastia
+23:22:30''334 <vornoff> postioplastia
+23:22:30''560 <Dani_1026> falioplastia
+23:22:30''706 <Jeronimo> postioplastia
+23:22:31''448 <francinco> postioplastia
+23:22:31''449 <Saga_Noren> 4,1>>>GLEVION2,0 scratchea
+23:22:31''509 <bobonita> postioplastia
+23:22:31''598 <Ale> postioplastia
+23:22:31''989 <Berkowitz> postioplastia
+23:22:32''734 <Kurage> falioplastia
+23:22:32''953 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:22:33''686 <seo_d|^_^|b> glevvvvvv 
+23:22:34''457 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 00''08
+23:22:35''962 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 00''35
+23:22:36''055 <Jeronimo> pues vale xD
+23:22:36''200 <lablanco> doble scratch
+23:22:37''286 <AlaskaYoung> p m
+23:22:37''466 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''66
+23:22:38''970 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 01''37
+23:22:40''459 <seo_d|^_^|b> daniiiiiiiii califa kurageeeee
+23:22:40''483 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 01''46
+23:22:41''986 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''80
+23:22:43''335 <Jeronimo> bien dani, califa, kurrr, glev, seo!
+23:22:43''491 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''89
+23:22:43''728 <Dani_1026> bien ahí los circuncidados
+23:22:44''995 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>JERONIMO por 0,1 00''27
+23:22:47''516 <Jeronimo> otro!
+23:22:48''002 <Saga_Noren> 2,0 La buena: 0,4 POSTIOPLASTIA2,0 Mandada por: SAINT-
+23:22:48''886 <seo_d|^_^|b> ouch Jero
+23:22:51''539 <Glevion> sacamos 1 con el prepucio
+23:22:51''975 <Dani_1026> vamos, Jeronimo, deja ya la fimosis
+23:22:56''975 <Jeronimo> me estoy llevando enl os playoffs todo lo que no me lleve en la fase regular
+23:22:58''982 <bobonita> una de esas les hacía a los emperadores
+23:23:00''010 <Saga_Noren> 2,14 Puntuación de equipos
+23:23:01''018 <Saga_Noren> 2,14 1º 0,1 108 0,6LIDERES
+23:23:02''230 <Saga_Noren> 2,14 2º 0,1 98 4,1KAMIKAZES
+23:23:04''369 <Jeronimo> jaja
+23:23:06''469 <Saga_Noren> 0,1 Pregunta: 0,4 29 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:23:08''275 <Saga_Noren> 1,8 COTILLEO-TV0,1 ¡HOLA, CHICOS! ¿QUIÉN PRESENTÓ ESTE PROGRAMA INFANTIL? (1984-1987)4,0 ( 3 palabras )
+23:23:11''606 <Glevion> mayra gomez kemp
+23:23:11''741 <Jeronimo> letiia
+23:23:12''222 <lablanco> maria luisa seco
+23:23:13''167 <AlaskaYoung> mayra gomez
+23:23:13''643 <Dani_1026> mayra gomez kemp
+23:23:13''819 <PadovanO> mayra gomez kemp
+23:23:13''905 <Jeronimo> mayra gomez ke,mp
+23:23:13''985 <Glevion> maria luisa seoc
+23:23:14''251 <Berkowitz> mayra gomez kemp
+23:23:14''419 <Kurage> mayra gomez kemps
+23:23:14''575 <francinco> mayra gomez kemp
+23:23:14''671 <AlaskaYoung> maria luis sezsoz
+23:23:14''998 <seo_d|^_^|b> mayra gomez kemp
+23:23:15''154 <Aletheia> maria luisa seco
+23:23:15''213 <Saga_Noren> 0,6>>>LABLANCO4,0 acea
+23:23:15''283 <Jeronimo> maria luisa sec
+23:23:15''379 <bobonita> maria luisa seco
+23:23:16''523 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>ALETHEIA por 0,1 00''94
+23:23:16''726 <AlaskaYoung> b
+23:23:17''022 <seo_d|^_^|b> bien
+23:23:17''103 <francinco> buenaa
+23:23:17''226 <Aletheia> oleee
+23:23:17''386 <Clyde82> ole lablanco
+23:23:18''241 <PadovanO> ya decía yo
+23:23:18''779 <bobonita> olee
+23:23:19''531 <Saga_Noren> 2,0 La buena: 0,4 MARIA LUISA SECO2,0 Mandada por: LUIGI
+23:23:22''549 <Kurage> y todos compiando a Glevion
+23:23:22''799 <padel_lobb> oh my god
+23:23:22''901 <Jeronimo> mejor fiarse de lablanco en una de los años 70 que en glev, si
+23:23:23''364 <Dani_1026> si eso lo hago yo!
+23:23:23''531 <Jeronimo> xD
+23:23:26''804 <PadovanO> yo pensaba en miriam diaz aroca xD
+23:23:26''936 <Kurage> que no tiene infancia ni la suya
+23:23:29''532 <Glevion> no era años 70
+23:23:31''572 <lablanco> si
+23:23:33''181 <Kurage> va a tener de los 80
+23:23:34''452 <lablanco> 1979 o asi
+23:23:34''557 <Saga_Noren> 0,1 Pregunta: 0,4 30 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:23:36''381 <Saga_Noren> 12,8 MÚSICA0,1 ¿QUÉ GRUPO INTERPRETA "(YOU WANT TO) MAKE A MEMORY"? (2007)4,0 ( 2 palabras )
+23:23:36''876 <Jeronimo> ves?
+23:23:40''108 <Jeronimo> lady ga ga no
+23:23:40''395 <Saga_Noren> 0,14 xxx xxxx
+23:23:41''950 <lablanco> the cure
+23:23:42''431 <PadovanO> the cure
+23:23:42''850 <Dani_1026> the cure
+23:23:42''929 <Glevion> the cult
+23:23:42''931 <lablanco> the cult
+23:23:42''932 <Fragile> the clash
+23:23:43''009 <Kurage> the cure
+23:23:43''088 <Califa> the cure
+23:23:43''168 <AlaskaYoung> the cure
+23:23:43''248 <padel_lobb> the cult
+23:23:43''250 <bobonita> the cure
+23:23:43''252 <Clyde82> the cure
+23:23:43''328 <Jeronimo> the cure
+23:23:43''330 <vornoff> the cure
+23:23:43''331 <Ale> te cure
+23:23:43''405 <Saga_Noren> 0,14 xxx xxxI
+23:23:43''458 <Berkowitz> the cure
+23:23:43''537 <francinco> tghe cure
+23:23:43''639 <cosiquina> the cure
+23:23:43''838 <Dani_1026> the cult
+23:23:44''120 <PadovanO> the cult
+23:23:44''205 <seo_d|^_^|b> bon jobi
+23:23:44''207 <Aletheia> the cure
+23:23:44''437 <Clyde82> the 
+23:23:44''522 <Jeronimo> the clash
+23:23:44''759 <Glevion> bon jovi
+23:23:44''843 <vornoff> the 
+23:23:45''048 <Dani_1026> bon jovi
+23:23:45''268 <Kurage> the
+23:23:45''368 <AlaskaYoung> bon jovi
+23:23:45''466 <PadovanO> bon jovi
+23:23:45''548 <seo_d|^_^|b> bon jovi
+23:23:45''628 <lablanco> bon jovi
+23:23:45''722 <Ale> te cult
+23:23:45''942 <vornoff> bon jovi
+23:23:46''147 <Jeronimo> bon jovi
+23:23:46''233 <padel_lobb> bon jovi
+23:23:46''313 <bobonita> bon jovbi
+23:23:46''315 <Kurage> bon jovi
+23:23:46''440 <Fragile> bon jovi
+23:23:46''521 <Berkowitz> bon jovi
+23:23:46''854 <cosiquina> bon jovi
+23:23:47''120 <Clyde82> bon jovi
+23:23:47''209 <Aletheia> bon jovi
+23:23:47''432 <Jeronimo> the culti
+23:23:47''767 <Ale> bon jovi
+23:23:47''779 <Saga_Noren> 4,1>>>GLEVION2,0 scratchea
+23:23:48''393 <Jeronimo> xD
+23:23:48''862 <cosiquina> bon jovi
+23:23:49''284 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 00''28
+23:23:50''787 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 00''60
+23:23:51''381 <seo_d|^_^|b> glevvvvv  daniiiiiiii
+23:23:52''291 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 00''70
+23:23:53''795 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 00''78
+23:23:53''993 <Kurage> jajaja Jeronimo
+23:23:54''072 <Jeronimo> bien glev, dani
+23:23:55''308 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''86
+23:23:56''203 <Jeronimo> bieeeen seo
+23:23:56''812 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''18
+23:23:58''316 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''38
+23:23:59''821 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 01''47
+23:24:01''324 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''55
+23:24:02''844 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''68
+23:24:03''403 <Jeronimo> bien, joder
+23:24:04''348 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''76
+23:24:05''860 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>COSIQUINA por 0,1 00''10
+23:24:07''468 <Kurage> si me río me duele la cabeza
+23:24:08''868 <Saga_Noren> 2,0 La buena: 0,4 BON JOVI2,0 Mandada por: JB
+23:24:09''205 <Aletheia> aupa cosiquina
+23:24:09''541 <Kurage> no me hagas reír
+23:24:09''623 <seo_d|^_^|b> jeroooooo kurage fravgile berkoooooooo
+23:24:11''058 <lablanco> joer que vienen
+23:24:11''234 <seo_d|^_^|b> la puse con be la primera vez, qué mal
+23:24:12''437 <Jeronimo> ole kur, fra y berko!
+23:24:20''876 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:24:21''885 <Saga_Noren> 0,1 22 1,0·1,0LABLANCO1,0–
+23:24:23''388 <Saga_Noren> 0,1 21 1,0·1,0DANI_10261,0–GLEVION1,0–
+23:24:23''477 <seo_d|^_^|b> gogogo Kamis
+23:24:24''893 <Saga_Noren> 0,1 20 1,0·1,0ALASKAYOUNG1,0–
+23:24:25''629 <seo_d|^_^|b> un esfuerzo
+23:24:26''409 <Saga_Noren> 0,1 17 1,0·1,0PADOVANO1,0–
+23:24:27''924 <Saga_Noren> 0,1 12 1,0·1,0CLYDE821,0–JERONIMO1,0–KURAGE1,0–VORNOFF1,0–
+23:24:29''143 <Dani_1026> vamos!
+23:24:29''431 <Saga_Noren> 0,1 9 1,0·1,0COSIQUINA1,0–
+23:24:30''932 <Saga_Noren> 0,1 8 1,0·1,0BERKOWITZ1,0–CALIFA1,0–FRANCINCO1,0–SEO_D|^_^|B1,0–
+23:24:31''045 <Jeronimo> yo le pongo ganas, seo
+23:24:32''437 <Saga_Noren> 0,1 7 1,0·1,0ALETHEIA1,0–BOBONITA1,0–FRAGILE1,0–PADEL_LOBB1,0–
+23:24:33''941 <Saga_Noren> 0,1 1 1,0·1,0ALE1,0–
+23:24:36''114 <Kurage> yo no
+23:24:37''692 <Jeronimo> enga ale, amos arriba!
+23:24:37''979 <Kurage> xD
+23:24:38''463 <Saga_Noren> 0,1 Pregunta: 0,4 31 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:24:40''286 <Saga_Noren> 5,10 FILOSOFÍA0,1 PARA WITTGENSTEIN LA FILOSOFÍA ES LA SUMA DE...4,0 ( 3 palabras )
+23:24:43''327 <Glevion> a + b
+23:24:44''029 <Kurage> mucha mierda
+23:24:44''250 <lablanco> mierda y caca
+23:24:44''301 <Saga_Noren> 0,14 xxxxxx x xxxxxxxxxx
+23:24:44''581 <Jeronimo> jaja
+23:24:44''693 <PadovanO> y a b
+23:24:44''797 <Ale> a `b
+23:24:47''302 <Saga_Noren> 0,14 xxxxxA x xxxAxxxxxA
+23:24:47''305 <Jeronimo> seguro
+23:24:49''793 <Fragile> metafisica fisica y
+23:24:50''952 <Ale> xD
+23:24:51''317 <Saga_Noren> 0,14 xxxIxA x xxxAxIxIxA
+23:24:51''714 <Glevion> y fisica metafisica
+23:24:52''339 <Dani_1026> y metafiscia fif
+23:24:52''432 <Jeronimo> metafisica y fisica
+23:24:52''534 <Aletheia> y fisica metafisica
+23:24:52''536 <Berkowitz> y metafisica fisica
+23:24:52''910 <Kurage> y fisica metafisica
+23:24:53''063 <bobonita> ciencia y metafisica
+23:24:53''294 <seo_d|^_^|b> fisica y metafisicia
+23:24:53''837 <Ale> y metafisica fisica
+23:24:54''062 <PadovanO> y musica metafisica
+23:24:54''221 <seo_d|^_^|b> fisica y metafisica
+23:24:54''764 <Dani_1026> y metafisica fciencia
+23:24:55''317 <Saga_Noren> 0,14 xOxIxA x xxxAxIxIxA
+23:24:55''767 <francinco> y metafisica fisica
+23:24:56''086 <Aletheia> fisica y metafisica
+23:24:56''415 <Dani_1026> ciencia y metafisica
+23:24:57''354 <Kurage> ciencia y metaifsiia
+23:24:57''356 <AlaskaYoung> y metafisica logica
+23:24:57''540 <lablanco> metafisica y logica
+23:24:57''625 <Glevion> y metafisica logica
+23:24:57''628 <Ale> y musica metafisica
+23:24:57''955 <Dani_1026> logica y metafisica
+23:24:58''219 <Clyde82> y metafisica logica
+23:24:58''297 <Jeronimo> metafisica y logica
+23:24:58''378 <cosiquina> y metafisica logica
+23:24:58''380 <vornoff> metafisica y logica
+23:24:58''458 <Califa> metafisica y logica
+23:24:58''460 <Fragile> metafisica y logica
+23:24:58''689 <PadovanO> y metafisica logica
+23:24:59''098 <padel_lobb> y metafisica logic
+23:24:59''218 <Aletheia> logica y metafisica
+23:24:59''343 <Kurage> y metafisica logica
+23:24:59''596 <seo_d|^_^|b> logica y metafisica
+23:24:59''877 <padel_lobb> q
+23:25:00''195 <francinco> y metafisica logica
+23:25:00''339 <Ale> metafisica y logica
+23:25:00''354 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:25:00''503 <padel_lobb> qa
+23:25:01''795 <padel_lobb> adslkfslk
+23:25:01''869 <Saga_Noren> 0,6>>>LABLANCO 1,0 a 0,1 00''18
+23:25:02''178 <Aletheia> ole AlaskaYoung
+23:25:03''373 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''26
+23:25:04''878 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 00''59
+23:25:05''369 <Kurage> grande Fragile abriendo la lata
+23:25:05''544 <Jeronimo> bien lanzada, Fragile
+23:25:06''381 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 00''86
+23:25:07''197 <seo_d|^_^|b> glevvvvv daniiiiiiiii 
+23:25:07''885 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 00''94
+23:25:08''325 <Jeronimo> oles glev, Dani_1026
+23:25:09''390 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''02
+23:25:10''078 <seo_d|^_^|b> jeroooooo 
+23:25:10''897 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''02
+23:25:12''397 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 01''10
+23:25:13''902 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''10
+23:25:15''407 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 01''33
+23:25:15''778 <Kurage> lo único que no voy a comer piña yo, me temo
+23:25:16''273 <seo_d|^_^|b> califaa fragileeee
+23:25:16''926 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 01''86
+23:25:18''430 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 01''98
+23:25:18''902 <Jeronimo> pero lo minimo era poder entrar, fragileee (ole, bien, pensaba que ya no xD)
+23:25:19''934 <Saga_Noren> 2,0 El/la primer@ sin puntos: 4,1>>>SEO_D|^_^|B por 0,1 00''25
+23:25:20''653 <seo_d|^_^|b> kurageeeee 
+23:25:21''018 <Jeronimo> bien clifa, kur
+23:25:22''974 <Saga_Noren> 2,0 La buena: 0,4 LOGICA Y METAFISICA2,0 Mandada por: MOLLYJONES
+23:25:23''259 <Jeronimo> amos seo, casi
+23:25:23''752 <Kurage> oooooooooooh, sí que hay piña
+23:25:24''241 <lablanco> vamos un punto más
+23:25:34''544 <padel_lobb> y una pregunta menos
+23:25:34''974 <Saga_Noren> 2,14 Puntuación de equipos
+23:25:35''982 <Saga_Noren> 2,14 1º 0,1 121 0,6LIDERES
+23:25:37''198 <Saga_Noren> 2,14 2º 0,1 111 4,1KAMIKAZES
+23:25:41''442 <Saga_Noren> 0,1 Pregunta: 0,4 32 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:25:42''585 <Kurage> me pica
+23:25:43''244 <Saga_Noren> 2,11 ECONOMÍA0,1 MICROECONOMÍA - COSTES DE ACUDIR AL BANCO A RETIRAR DINERO DE UNA CUENTA CORRIENTE4,0 ( 5 palabras )
+23:25:45''123 <Jeronimo> la nariz?
+23:25:47''248 <Saga_Noren> 0,14 xxxxxx xx xxxxx xx xxxxxxx
+23:25:48''637 <AlaskaYoung> costes en suela de zapatos
+23:25:50''709 <Glevion> costes en suela de zapato
+23:25:51''255 <Kurage> costes de gestion gastos de
+23:25:51''631 <Saga_Noren> 0,6>>>ALASKAYOUNG4,0 acea
+23:25:52''344 <Jeronimo> en serio?
+23:25:53''001 <bobonita> olee
+23:25:53''149 <Dani_1026> hostia
+23:25:53''487 <Clyde82> costes de juas 
+23:25:53''570 <Glevion> bueno pues nada
+23:25:54''380 <Jeronimo> pensaba que era coña
+23:25:54''451 <Saga_Noren> 2,0 Las buenas: 0,4 COSTES EN SUELA DE ZAPATOS, COSTE EN SUELA DE ZAPATOS2,0 Mandada por: JOS85E
+23:25:54''989 <francinco> buena
+23:25:55''084 <PadovanO> plases xD
+23:25:55''176 <Kurage> juas
+23:25:55''264 <Jeronimo> xDDDDDDD
+23:25:55''562 <lablanco> eh?
+23:25:55''653 <Dani_1026> buena
+23:25:56''291 <Aletheia> buena AlaskaYoung xDDDDDD
+23:25:57''876 <Fragile> en serio?
+23:25:58''183 <lablanco> pensaba que era coña
+23:25:59''126 <Glevion> tuve que borrar un "de"
+23:25:59''766 <lablanco> enorme AlaskaYoung 
+23:26:00''974 <Aletheia> nono
+23:26:01''342 <Jeronimo> pero esto de donde ha salido? jaja
+23:26:02''362 <Aletheia> jajajaja
+23:26:02''488 <Kurage> qué mierda es esta
+23:26:03''203 <Clyde82> eso es por ir andando xD
+23:26:05''614 <AlaskaYoung> de toda la vida
+23:26:06''318 <PadovanO> primera vez que lo escucho
+23:26:09''481 <Saga_Noren> 0,1 Pregunta: 0,4 33 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:26:10''231 <Jeronimo> jarll
+23:26:11''290 <Saga_Noren> 4,8 MISCELÁNEA0,1 (CÓMIC) AUTOR DEL MANGA "GAMMA, EL HOMBRE DE HIERRO".4,0 ( 2 palabras )
+23:26:15''301 <Saga_Noren> 0,14 xxxxxxxx xxxxxxxx
+23:26:17''858 <lablanco> un japo
+23:26:18''311 <Saga_Noren> 0,14 xxxUxxxx xxxxxxxx
+23:26:18''759 <Glevion> shigeru miyamoto
+23:26:19''569 <Jeronimo> toriyama no
+23:26:20''662 <Dani_1026> shigeru miyamoto
+23:26:21''157 <Aletheia> shigeru miaymoto
+23:26:22''090 <Califa> shigery miyamoto
+23:26:22''312 <Saga_Noren> 0,14 xxxUxxxO xxxxxOxO
+23:26:22''525 <Berkowitz> shigeru miyamoto
+23:26:22''916 <Kurage> no se sabe
+23:26:23''395 <Ale> shigeru miyamoto
+23:26:24''227 <Kurage> siguiente
+23:26:24''600 <Jeronimo> no inventes
+23:26:26''313 <Saga_Noren> 0,14 xxxUxIxO xxxxxOxO
+23:26:27''563 <lablanco> miyamoto yausjiro
+23:26:27''791 <Kurage> y
+23:26:28''070 <Dani_1026> miyamoto
+23:26:28''255 <Glevion> no invento, existe xD
+23:26:28''795 <Saga_Noren> 0,14 YxxUxIxO YxxxxOxO
+23:26:30''328 <Saga_Noren> 0,14 YAxUxIxO YAxAxOxO
+23:26:30''725 <seo_d|^_^|b> miyamoto yasujiro
+23:26:30''812 <lablanco> miyamoto yasujiro
+23:26:31''271 <padel_lobb> miyamoto yasujito
+23:26:31''667 <Glevion> yasujiro yamamoto
+23:26:31''763 <PadovanO> yasujiro yakamoto
+23:26:31''862 <Ale> miyamoto yausjiro
+23:26:31''949 <AlaskaYoung> yasujiro yamamoto
+23:26:31''951 <Jeronimo> miyamoto yasujiro
+23:26:32''053 <Califa> miyamoto yasujiro
+23:26:32''139 <vornoff> yasujiro yamamoto
+23:26:32''586 <bobonita> yasuhiro yamamoto
+23:26:32''784 <Aletheia> yasujiro yamamoto
+23:26:33''931 <Kurage> yasujiro yamamoto
+23:26:34''012 <Dani_1026> yasujiro yamamoto
+23:26:34''321 <cosiquina> yasujiro yamamoto
+23:26:34''344 <Saga_Noren> 0,14 YAxUxITO YAxAxOTO
+23:26:34''445 <Ale> miyamoto yusjiro
+23:26:34''879 <PadovanO> yasujiro yamamoto
+23:26:34''956 <Berkowitz> yasujiro yamamto
+23:26:35''061 <seo_d|^_^|b> yasujir yamamot
+23:26:35''440 <Jeronimo> yamamoto yasujiro
+23:26:35''875 <Califa> miyamoto
+23:26:35''970 <AlaskaYoung> yamamoto yasuhito
+23:26:36''997 <padel_lobb> yasujiro yamamozo
+23:26:37''079 <Dani_1026> yasujito yamamoto
+23:26:37''160 <francinco> yasumoto jasuhito
+23:26:37''162 <Glevion> yasuhito yamamoto
+23:26:37''164 <Clyde82> yasujiro yamasoto
+23:26:37''904 <AlaskaYoung> yamamoto yasurito
+23:26:37''985 <Ale> yamamoto yausjiro
+23:26:38''290 <Jeronimo> yasujito yamamoto
+23:26:38''377 <Aletheia> yamamoto yasuhito
+23:26:38''515 <cosiquina> yasujiro yakamoto
+23:26:38''743 <lablanco> yasujito yamamoto
+23:26:38''984 <Saga_Noren> 0,6>>>ALASKAYOUNG2,0 scratchea
+23:26:39''117 <padel_lobb> yasujiro yamamotp
+23:26:39''226 <Kurage> yasujito yamamoto
+23:26:39''428 <vornoff> yamamoto yasujito
+23:26:39''593 <Dani_1026> yamamoto yasuhito
+23:26:40''121 <bobonita> yasuhito yamamoto
+23:26:40''488 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 01''19
+23:26:40''602 <Jeronimo> yamamoto yasuhiro
+23:26:40''685 <padel_lobb> kljadsfkpjsd
+23:26:40''843 <Aletheia> ole AlaskaYoung
+23:26:41''322 <bobonita> jajajaj
+23:26:41''993 <Saga_Noren> 2,0 El/la primer@ sin puntos: 0,6>>>ALETHEIA por 0,1 00''41
+23:26:43''036 <seo_d|^_^|b> glevvvv
+23:26:44''394 <Jeronimo> bien glev, no ibas mal
+23:26:45''000 <Saga_Noren> 2,0 La buena: 0,4 YASUHITO YAMAMOTO2,0 Mandada por: STL
+23:26:46''659 <Jeronimo> deberia confiar mas en ti
+23:26:47''574 <Dani_1026> bien, Glevion
+23:26:48''040 <PadovanO> hito!
+23:26:49''093 <Jeronimo> xD
+23:26:49''532 <Glevion> shigeru es el de nintendo
+23:26:50''848 <Glevion> era medio troll
+23:26:51''620 <Glevion> pero weno
+23:26:52''664 <lablanco> pues triple empate en individual y +11
+23:26:57''017 <Saga_Noren> 2,14 Puntuación de equipos
+23:26:58''025 <Saga_Noren> 2,14 1º 0,1 123 0,6LIDERES
+23:26:58''432 <Jeronimo> vamos kamis, a por 12!
+23:26:59''236 <Saga_Noren> 2,14 2º 0,1 112 4,1KAMIKAZES
+23:27:03''482 <Saga_Noren> 0,1 Pregunta: 0,4 34 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:27:05''289 <Saga_Noren> 1,10 POLÍTICA0,1 ¿QUIÉN NOMBRA AL GOBERNADOR DEL BANCO DE ESPAÑA?4,0 ( 1 palabra )
+23:27:05''920 <Jeronimo> luego reclamamos 2
+23:27:06''375 <Jeronimo> xD
+23:27:07''013 <Glevion> rye
+23:27:07''099 <Dani_1026> rey
+23:27:07''317 <seo_d|^_^|b> rey
+23:27:07''405 <Califa> rey
+23:27:07''484 <PadovanO> rey
+23:27:07''564 <Aletheia> rey
+23:27:07''643 <Clyde82> rey
+23:27:07''724 <Kurage> rey
+23:27:07''845 <Glevion> rey
+23:27:08''073 <padel_lobb> rey
+23:27:08''157 <AlaskaYoung> rey
+23:27:08''159 <Dani_1026> presidente
+23:27:08''236 <francinco> rey
+23:27:08''316 <Berkowitz> rey
+23:27:08''318 <Fragile> rey
+23:27:08''320 <bobonita> rey
+23:27:08''464 <Jeronimo> pres
+23:27:08''610 <Glevion> presidente
+23:27:08''702 <Ale> rey
+23:27:08''704 <cosiquina> rey
+23:27:08''906 <Jeronimo> rey
+23:27:08''988 <Clyde82> presidente
+23:27:09''069 <vornoff> rey+
+23:27:09''150 <AlaskaYoung> presidente
+23:27:09''434 <Kurage> presidente
+23:27:09''516 <Dani_1026> ministros
+23:27:09''639 <PadovanO> presidente
+23:27:09''729 <Califa> presidente
+23:27:09''731 <seo_d|^_^|b> presidente
+23:27:09''806 <lablanco> gobierno
+23:27:09''886 <francinco> presidente
+23:27:09''965 <Berkowitz> presidnete
+23:27:10''104 <Saga_Noren> 4,1>>>DANI_10262,0 scratchea
+23:27:10''239 <Dani_1026> presidente
+23:27:10''339 <Ale> presidente
+23:27:10''426 <Clyde82> gobernador
+23:27:10''428 <cosiquina> presidente
+23:27:11''314 <francinco> gob ierno
+23:27:11''394 <PadovanO> gobierno
+23:27:11''614 <Saga_Noren> 4,1>>>SEO_D|^_^|B 1,0 a 0,1 00''21
+23:27:12''837 <seo_d|^_^|b> daniiiiii
+23:27:12''984 <Clyde82> la ramona
+23:27:13''130 <Saga_Noren> 4,1>>>CALIFA 1,0 a 0,1 00''30
+23:27:14''633 <Saga_Noren> 0,6>>>PADOVANO 1,0 a 0,1 00''38
+23:27:15''741 <seo_d|^_^|b> califaaa
+23:27:16''136 <Saga_Noren> 0,6>>>ALETHEIA 1,0 a 0,1 00''46
+23:27:17''641 <Saga_Noren> 0,6>>>CLYDE82 1,0 a 0,1 00''54
+23:27:18''373 <Jeronimo> no se puede hablar joer, como no me dejeis entrar...
+23:27:19''161 <Saga_Noren> 4,1>>>KURAGE 1,0 a 0,1 00''62
+23:27:20''665 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''74
+23:27:22''143 <Jeronimo> bien dani, seo, califa! Kurage!
+23:27:22''192 <Saga_Noren> 0,6>>>PADEL_LOBB 1,0 a 0,1 00''97
+23:27:22''788 <seo_d|^_^|b> kurageeeeee glevvvvvvv 
+23:27:23''695 <Jeronimo> oles glev
+23:27:23''696 <Saga_Noren> 0,6>>>ALASKAYOUNG 1,0 a 0,1 01''05
+23:27:25''200 <Saga_Noren> 0,6>>>FRANCINCO 1,0 a 0,1 01''13
+23:27:25''645 <lablanco> vaya manera más tonta de perder el mvp
+23:27:26''704 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 01''21
+23:27:28''209 <Saga_Noren> 4,1>>>FRAGILE 1,0 a 0,1 01''21
+23:27:29''732 <Saga_Noren> 4,1>>>BOBONITA 1,0 a 0,1 01''22
+23:27:30''525 <seo_d|^_^|b> berkooooooooo fragileeeeeee
+23:27:30''824 <Jeronimo> entro o no? no entrar seria verguenza maxima xD
+23:27:31''236 <Saga_Noren> 4,1>>>ALE 1,0 a 0,1 01''60
+23:27:32''201 <seo_d|^_^|b> boboooooo
+23:27:32''744 <Saga_Noren> 0,6>>>COSIQUINA 1,0 a 0,1 01''60
+23:27:33''412 <seo_d|^_^|b> aleeeeeeeeeee
+23:27:34''249 <Saga_Noren> 4,1>>>JERONIMO 1,0 a 0,1 01''80
+23:27:35''753 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''96
+23:27:35''850 <Jeronimo> Berkowitz, Fragile, bobonita Ale (bravoooooooo)
+23:27:36''335 <seo_d|^_^|b> jeroooooooooooo
+23:27:37''895 <Jeronimo> uf uf, estoy xD
+23:27:38''761 <Saga_Noren> 2,0 Las buenas: 0,4 REY, EL REY2,0 Mandada por: MISSY
+23:27:42''779 <Jeronimo> muy bien jugado todos
+23:27:44''021 <seo_d|^_^|b> 1.80 en rey, telita
+23:27:46''381 <Glevion> todaví ano ha acabado
+23:27:46''588 <lablanco> falta una
+23:27:46''696 <Jeronimo> enhorabuena lideres, grandisima partida!
+23:27:48''793 <Jeronimo> ah
+23:27:50''761 <Saga_Noren> 2,14 Puntuación de equipos
+23:27:51''769 <Saga_Noren> 2,14 1º 0,1 131 0,6LIDERES
+23:27:52''533 <Glevion> lablanqueando
+23:27:52''969 <Saga_Noren> 2,14 2º 0,1 122 4,1KAMIKAZES
+23:27:53''171 <Glevion> xD
+23:27:54''000 <Jeronimo> maldito lab
+23:27:57''205 <Saga_Noren> 0,1 Pregunta: 0,4 35 / 350,14 Base Datos Preguntas: 12,15 TrivialIrc
+23:27:58''051 <Jeronimo> pensaba que lo decia porque quedaba 1
+23:27:58''746 <Jeronimo> xD
+23:27:59''010 <Saga_Noren> 1,11 DEPORTE0,1 FÚTBOL - CON QUÉ APODO SE CONOCE AL EQUIPO DE BOCA JUNIORS4,0 ( 1 palabra )
+23:28:01''684 <Dani_1026> eneizes
+23:28:02''099 <Glevion> gilipollas
+23:28:02''200 <lablanco> xeneize
+23:28:02''628 <Kurage> ricos
+23:28:02''738 <Glevion> eneizes
+23:28:02''822 <PadovanO> xeneizes
+23:28:02''901 <Dani_1026> xeneizes
+23:28:03''169 <Berkowitz> xeneizes
+23:28:03''254 <Califa> eneizes
+23:28:03''523 <Glevion> xeneizes
+23:28:03''607 <Jeronimo> eneizes
+23:28:03''750 <padel_lobb> seneizes
+23:28:03''836 <AlaskaYoung> xeneize
+23:28:04''603 <Aletheia> xeneizaee
+23:28:04''606 <Ale> xeneizes
+23:28:04''753 <vornoff> xeneizes
+23:28:04''991 <Jeronimo> xeneizase
+23:28:05''558 <Califa> xeneize
+23:28:05''833 <Saga_Noren> 0,6>>>PADOVANO2,0 scratchea
+23:28:06''077 <seo_d|^_^|b> xeneizes
+23:28:07''338 <Saga_Noren> 4,1>>>DANI_1026 1,0 a 0,1 00''07
+23:28:07''874 <Kurage> xD
+23:28:07''966 <Aletheia> olee PadovanO
+23:28:08''841 <Saga_Noren> 4,1>>>BERKOWITZ 1,0 a 0,1 00''34
+23:28:09''187 <Glevion> el gilipollas no iba a ti, eh xD
+23:28:10''023 <PadovanO> solo vale en plural xD
+23:28:10''109 <lablanco> no jodas que no vale singular
+23:28:10''346 <Saga_Noren> 4,1>>>GLEVION 1,0 a 0,1 00''70
+23:28:11''397 <AlaskaYoung> p pliural
+23:28:11''849 <Saga_Noren> 4,1>>>ALE 1,0 a 0,1 01''78
+23:28:13''355 <Saga_Noren> 0,6>>>VORNOFF 1,0 a 0,1 01''93
+23:28:13''597 <seo_d|^_^|b> daniiiiiii berkooooooooooo glevvvvvv aleeeeeeeeee
+23:28:15''350 <Kurage> menuda inventada
+23:28:16''367 <Saga_Noren> 2,0 Las buenas: 0,4 BOSTEROS, XENEIZES2,0 Mandada por: RORONOAZORO
+23:28:18''769 <Clyde82> grande PadovanO y lablanco
+23:28:19''731 <Jeronimo> Ale, a buenas horas remontas! :P
+23:28:23''200 <Jeronimo> bien kamis ultimos entrando
+23:28:24''976 <bobonita> zorionak, líderes!!!!
+23:28:25''886 <Aletheia> plasessss lideresssssssssssssssssssssssssssssssssssssssssssssssssssssss
+23:28:26''184 <Glevion> enhorabuena Líderes
+23:28:26''896 <Dani_1026> bien jugado, Líderes! Enhorabuena
+23:28:27''165 <seo_d|^_^|b> bien jugado Líderes, enhorabuena
+23:28:27''773 <francinco> bien jugado kamis
+23:28:28''395 <Saga_Noren> 0,4 PARTIDA FINALIZADA
+23:28:28''682 <lablanco> victoria!!!!
+23:28:28''931 <Jeronimo> ahora si, perdon por el alzheimer
+23:28:29''899 <Saga_Noren> 2,14 Puntuación de equipos
+23:28:30''486 <Berkowitz> gg
+23:28:30''586 <PadovanO> plases
+23:28:30''670 <AlaskaYoung> m b todos
+23:28:30''922 <Saga_Noren> 2,14 1º 0,1 133 0,6LIDERES
+23:28:31''286 <Fragile> gracias por el bot, sonik
+23:28:32''022 <Aletheia> bien jugado kamis!!!!
+23:28:32''123 <Saga_Noren> 2,14 2º 0,1 126 4,1KAMIKAZES
+23:28:32''601 <Clyde82> bravo Kamis!
+23:28:32''852 <Kurage> plases todos!
+23:28:33''338 <Saga_Noren> 2,14· Respuestas acertadas ·
+23:28:33''494 <Califa> Enhorabuena lideres !!!
+23:28:34''346 <Saga_Noren> 0,1 25 1,0·1,0GLEVION1,0–
+23:28:35''188 <Kurage> noras, líderes!
+23:28:35''850 <Saga_Noren> 0,1 24 1,0·1,0ALASKAYOUNG1,0–DANI_10261,0–
+23:28:35''901 <Fragile> gran partida, lideres
+23:28:36''312 <bobonita> 4[Glevion4] y olé
+23:28:36''972 <Jeronimo> noras a todos, plases lideres por la gran partida, felicidades
+23:28:37''352 <Saga_Noren> 0,1 23 1,0·1,0LABLANCO1,0–
+23:28:38''866 <Saga_Noren> 0,1 20 1,0·1,0PADOVANO1,0–
+23:28:38''888 <Dani_1026> enhorabuena por el MVP, Glevion
+23:28:39''978 <Aletheia> bien jugado todos
+23:28:40''371 <Saga_Noren> 0,1 15 1,0·1,0VORNOFF1,0–
+23:28:40''512 <Fragile> gg glevion
+23:28:41''771 <Califa> Bien peleado kamis !
+23:28:41''891 <Saga_Noren> 0,1 14 1,0·1,0CLYDE821,0–JERONIMO1,0–KURAGE1,0–
+23:28:42''708 <seo_d|^_^|b> enhorabuena a Glevion por el MVP
+23:28:42''790 <Glevion> qué cosas xD
+23:28:43''410 <Saga_Noren> 0,1 11 1,0·1,0COSIQUINA1,0–
+23:28:44''915 <Saga_Noren> 0,1 10 1,0·1,0BERKOWITZ1,0–CALIFA1,0–
+23:28:45''710 <Kurage> pues no se cobra
+23:28:46''418 <Saga_Noren> 0,1 9 1,0·1,0ALETHEIA1,0–FRAGILE1,0–FRANCINCO1,0–SEO_D|^_^|B1,0–
+23:28:46''983 <Califa> gracias por el bot ^sonik^!
+23:28:47''161 <Glevion> gracias, igualmente
+23:28:47''492 <Jeronimo> gracias ^sonik^ por poner el bot, se ha portado (mas o menos)
+23:28:47''924 <Saga_Noren> 0,1 8 1,0·1,0BOBONITA1,0–PADEL_LOBB1,0–
+23:28:47''998 <seo_d|^_^|b> y gracias a Sonikete por poner el bot
+23:28:48''453 <Aletheia> muchas gracias por el bot ^sonik^ ;D :****************
+23:28:49''407 <Clyde82> plases Glevion, AlaskaYoung, dani y lablanco
+23:28:49''432 <Saga_Noren> 0,1 3 1,0·1,0ALE1,0–
+23:28:52''454 <Saga_Noren> 0,2 SCRATCHES4,0 ALASKAYOUNG2,0 13 4,0 PADOVANO2,0 5 4,0 LABLANCO2,0 5 4,0 DANI_10262,0 4 4,0 GLEVION2,0 4 
+23:28:53''667 <Saga_Noren> 0,2 PALOS4,0 ALETHEIA2,0 4 4,0 PADOVANO2,0 3 4,0 COSIQUINA2,0 3 4,0 JERONIMO2,0 3 4,0 ALE2,0 3 
+23:28:54''199 <Jeronimo> ni cobrar ni delante D
+23:28:54''883 <Saga_Noren> 0,2 ACES4,0 PADOVANO2,0 1 4,0 VORNOFF2,0 1 4,0 LABLANCO2,0 1 4,0 ALASKAYOUNG2,0 1 4,0 BERKOWITZ2,0 1 
+23:28:55''307 <Jeronimo> xD
+23:28:57''660 <Kurage> con la de gasto farmacéutico que llevo yo este mes
+23:28:58''116 <Saga_Noren> 2,14 ---- Estadística de temas ----
+23:28:59''408 <^sonik^> enhorabuena lideres!
+23:28:59''637 <Saga_Noren> 1,11DEPORTE2,0-3 6,15CIENCIA2,0-2 12,8MÚSICA2,0-2 3,8GASTRONOMÍA2,0-2 5,11CINE2,0-2 
+23:29:00''839 <Saga_Noren> 4,11GEOGRAFÍA2,0-2 8,3HISTORIA2,0-2 11,10MITOLOGÍA2,0-2 4,8MISCELÁNEA2,0-2 5,10FILOSOFÍA2,0-2 
+23:29:01''129 <padel_lobb> ciaus, enhorabuena equipo, bien jugado Kamis
+23:29:01''212 <andresf> bien jugado todxs, interesante final
+23:29:02''053 <Saga_Noren> 1,8COTILLEO-TV2,0-2 1,10POLÍTICA2,0-2 3,15BIOLOGÍA2,0-1 3,11IDIOMAS2,0-1 4,15FÍSICA-QUÍMICA2,0-1 
+23:29:03''268 <Saga_Noren> 1,15INFORMÁTICA2,0-1 2,10ARTE2,0-1 6,8EROS-SEX2,0-1 0,10LITERATURA2,0-1 6,11PERSONAJES2,0-1 
+23:29:04''483 <Saga_Noren> 2,15MEDICINA-SALUD2,0-1 2,11ECONOMÍA2,0-1 
